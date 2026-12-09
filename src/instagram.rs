@@ -50,16 +50,9 @@ async fn publish(client: &Client, ig_id: &str, token: &str, post: &Post) -> Resu
     };
     let media_url = format!("https://{host}/v21.0/{ig_id}/media");
     let caption = caption(post);
-    let images: Vec<String> = post
-        .image_urls
-        .iter()
-        .take(10)
-        .map(|u| ig_image_url(u))
-        .collect();
-    // Warm the proxy cache so Instagram's own fetch is fast; failures surface later via Instagram anyway.
-    futures::future::join_all(images.iter().map(|u| client.get(u).send())).await;
+    let images = &post.image_urls[..post.image_urls.len().min(10)];
 
-    let creation_id = if let [image] = images.as_slice() {
+    let creation_id = if let [image] = images {
         call(
             client,
             &media_url,
@@ -72,7 +65,7 @@ async fn publish(client: &Client, ig_id: &str, token: &str, post: &Post) -> Resu
         .await?
     } else {
         let mut children = Vec::new();
-        for image in &images {
+        for image in images {
             children.push(
                 call(
                     client,
@@ -134,21 +127,19 @@ fn is_ready(body: &Value) -> Result<bool> {
     }
 }
 
-/// Chung Sen's legacy TLS (static RSA / 1024-bit DHE) and slow overseas link make Instagram time out (subcode 2207003),
-/// so its photos go through WordPress's Photon CDN (fetches over plain HTTP), resized to Instagram's max width.
-/// wsrv.nl was rejected by Instagram (subcode 2207052), likely Cloudflare blocking Meta's fetcher.
-fn ig_image_url(url: &str) -> String {
-    match url.strip_prefix("https://www.chungsen.com.hk/") {
-        Some(path) => format!("https://i0.wp.com/www.chungsen.com.hk/{path}?w=1440"),
-        None => url.to_string(),
-    }
-}
-
 /// POSTs a form and returns the `id` from the response.
+/// Instagram's fetch from Chung Sen times out now and then (subcode 2207003); the same URL usually works on retry.
 async fn call(client: &Client, url: &str, form: &[(&str, &str)]) -> Result<String> {
-    let res = client.post(url).form(form).send().await?;
-    let status = res.status();
-    let body: Value = serde_json::from_str(&res.text().await?).unwrap_or(Value::Null);
+    let mut tries = 0;
+    let (status, body) = loop {
+        let res = client.post(url).form(form).send().await?;
+        let status = res.status();
+        let body: Value = serde_json::from_str(&res.text().await?).unwrap_or(Value::Null);
+        tries += 1;
+        if tries >= 3 || !is_fetch_timeout(&body) {
+            break (status, body);
+        }
+    };
     if status.as_u16() == 429 || is_rate_limit(&body) {
         bail!(RateLimited);
     }
@@ -156,6 +147,10 @@ async fn call(client: &Client, url: &str, form: &[(&str, &str)]) -> Result<Strin
         .as_str()
         .map(String::from)
         .ok_or_else(|| anyhow!("Instagram {status}: {body}"))
+}
+
+fn is_fetch_timeout(body: &Value) -> bool {
+    body["error"]["error_subcode"].as_i64() == Some(2207003)
 }
 
 /// Graph API throttling codes, plus the content-publishing daily limit subcode.
@@ -235,13 +230,14 @@ mod tests {
     }
 
     #[test]
-    fn image_proxy() {
-        assert_eq!(
-            ig_image_url("https://www.chungsen.com.hk/attachment/2026-11/a.jpeg"),
-            "https://i0.wp.com/www.chungsen.com.hk/attachment/2026-11/a.jpeg?w=1440"
-        );
-        let aa = "https://www.aaproperty.com.hk/x.jpg";
-        assert_eq!(ig_image_url(aa), aa);
+    fn fetch_timeout_detection() {
+        assert!(is_fetch_timeout(
+            &json!({"error": {"code": -2, "error_subcode": 2207003}})
+        ));
+        assert!(!is_fetch_timeout(
+            &json!({"error": {"code": 9004, "error_subcode": 2207052}})
+        ));
+        assert!(!is_fetch_timeout(&json!({"id": "1"})));
     }
 
     #[test]
