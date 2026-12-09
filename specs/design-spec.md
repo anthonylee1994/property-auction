@@ -14,20 +14,24 @@ CLI: `property-auction [scrape|publish]`; no argument runs both. Meant to run fr
 
 Both sites are server-rendered UTF-8 HTML; no JS rendering or login needed.
 
+Chung Sen's server only accepts TLS 1.2 with static RSA key exchange (no ECDHE). rustls will never support that, so HTTP uses native-tls (OpenSSL on Linux).
+
 |                   | AA Property                                                                                              | Chung Sen                                                                                 |
 | ----------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | Index page        | `https://www.aaproperty.com.hk/aa/bid_list.php`                                                          | `https://www.chungsen.com.hk/tc/auction.php`                                              |
 | Auction date list | `<select id="biddate">` options; value = auction id (e.g. `20260023`), text = `YYYY/MM/DD time \| venue` | `<select>` options under "請選擇日期"; value = auction id (e.g. `897`), text = `D-M-YYYY` |
 | Per-date page     | `bid_list.php?bid={id}`                                                                                  | `auction.php?cid={id}`                                                                    |
 | Listing id        | `item.php?item_no={id}`                                                                                  | `auction_details.php?id={id}`                                                             |
-| Photos            | detail page: `upload/realestate/{item_no}_*.jpg` (incl. floor plan)                                      | detail page: all `../attachment/.../inner_*.jpeg`                                         |
+| Photos            | detail page: `upload/realestate/{item_no}_*.jpg` (incl. floor plan)                                      | detail page: all `../attachment/.../inner_*.jpeg` (floor plan excluded)                   |
 | Venue / time      | in option text                                                                                           | in the `auction_sub_title` block above each table                                         |
 
 Scrape steps per site:
 
 1. Fetch the index page, read all date options.
 2. Fetch every per-date page concurrently, parse the listing table rows.
-3. Fetch each new listing's detail page for its photo URLs (skipped for listings already in the DB with photos).
+3. Fetch each new listing's detail page for its photo URLs (skipped for listings already in the DB with photos), 8 at a time.
+
+A site that fails is logged and skipped; the other site still runs.
 
 Decision: Chung Sen's index already shows every date on one page, but we still fetch per `cid` so each row maps to an auction date without parsing the free-text header (where the date is split across `<strong>` tags). Costs ~5 extra requests per run.
 
@@ -68,16 +72,20 @@ CREATE TABLE property (
   ig_media_id      TEXT,              -- set once published
   posted_at        TEXT,
   updated_at       TEXT NOT NULL,
-  UNIQUE (source, source_id)
+  address_key      TEXT NOT NULL,     -- normalized address, see below
+  UNIQUE (source, address_key)
 );
 ```
 
 Decisions:
 
-- `(source, source_id)` is the dedupe key. Re-scrapes upsert and overwrite scraped fields (prices / viewing times change) but never touch `ig_media_id` / `posted_at`.
-- A property re-listed in a later auction gets a new site id, so it is a new row and gets posted again. Intended: it is a new auction.
+- Property dedupe key is `(source, address_key)`, not the site id: both sites give a re-listed unit a new id in each later auction and often reword the address (`新界` prefix, `字樓` vs `樓`, spacing, trailing notes after `。`). `address_key` normalizes those away. Re-scrapes upsert and overwrite scraped fields (incl. `source_id` / `auction_id`, so the row follows the newest listing) but never touch `ig_media_id` / `posted_at`, so a re-listed unit is not posted again.
+- Auctions are processed oldest first so the newest listing's data wins when a unit appears in several auctions.
+- Trade-off: address variants beyond the normalized ones still create a duplicate row; an edit to the address itself creates a new row.
+- DBs from before `address_key` are migrated on open: table rebuilt, duplicates merged (posted row, then newest auction, kept).
 - Contacts and viewing time are stored display-ready text: they are only shown, never queried. Contacts are normalized at scrape time to `name (digits)` per line.
-- Areas shown as `---` or empty become `NULL`.
+- Areas shown as `---` or empty become `NULL`. Area = first number in the cell; the rest of the text (`+平台120`, `(未核實)`) goes to `area_note`.
+- `opening_price` = first number in the cell (`自由250萬; 第二100` -> 250); non-numeric (`延期拍賣`) -> `NULL`.
 - Past auctions are kept (history); nothing is deleted.
 
 ## Instagram publishing
@@ -87,6 +95,7 @@ Uses the Instagram Graph API content publishing flow with `INSTAGRAM_ID` and `IN
 - 1 photo: `POST /{INSTAGRAM_ID}/media` with `image_url` + `caption` -> container id
 - 2+ photos (carousel): one `POST /{INSTAGRAM_ID}/media` per photo with `is_carousel_item=true`, then `POST /{INSTAGRAM_ID}/media` with `media_type=CAROUSEL`, `children` and `caption`
 - Then `POST /{INSTAGRAM_ID}/media_publish` with `creation_id` -> media id, saved to `ig_media_id`
+- Host picked by token: `EAA...` (Facebook login) -> `graph.facebook.com`, otherwise `graph.instagram.com`. Before publishing, polls the container's `status_code` every 3s (max 60s) until `FINISHED`; `ERROR`/`EXPIRED` skips the property.
 
 Rules:
 
@@ -108,19 +117,27 @@ Rules:
 - If `saleable_area` is missing, show `📏 建築面積：{gross_area} 呎` instead.
 - `opening_price` prints without a trailing `.0` (`3980`, `1.5`).
 - Mark posted right after each successful publish, so a failure mid-run doesn't double post on retry.
-- Stop the run when Instagram returns a rate-limit error; the rest go out next run.
+- Stop the run when Instagram returns a rate-limit error (HTTP 429, error code 4/17/32/613, or subcode 2207042); the rest go out next run. Other errors skip that property; it is retried next run.
 
 Trade-off: Instagram caps API posts per 24h (around 50–100 depending on account), while the two sites list roughly 100+ properties a week. A carousel counts as one post, but a backlog can still build up and posting may lag behind scraping.
 
 ## Stack
 
-- `tokio` + `reqwest` (rustls) — concurrent fetching
-- `scraper` — HTML parsing
+- `tokio` (current-thread) + `reqwest` (native-tls) + `futures` — concurrent fetching
+- `scraper` + `regex` — HTML parsing
 - `rusqlite` (bundled) — SQLite
 - `dotenvy`, `anyhow`, `serde_json`
 - `log` + `env_logger` — logging
 
-DB file path: `DATABASE_PATH` env, default `auction.db`.
+DB file path: `DATABASE_PATH` env, default `data/auction.db` (parent dir created if missing).
+
+## Deployment (Dokku)
+
+- Built from a multi-stage `Dockerfile` (release build, slim Debian runtime with `libssl3` + `ca-certificates` for native-tls).
+- No web process: `dokku ps:scale <app> web=0`. The job runs via Dokku cron in `app.json`, hourly, no argument (scrape + publish). Each run is a one-off container.
+- SQLite lives on a persistent mount: `dokku storage:mount <app> /var/lib/dokku/data/storage/<app>:/data`, `DATABASE_PATH=/data/auction.db`. Without it the DB is lost on every run and everything gets re-posted.
+- Secrets via `dokku config:set` (`INSTAGRAM_ID`, `INSTAGRAM_TOKEN`, `DATABASE_PATH`). `.env` is local-dev only; a missing `.env` is not an error.
+- Logs go to stderr; view with `dokku logs <app>` / `dokku cron:list <app>`.
 
 ## Logging
 
@@ -133,11 +150,11 @@ Examples:
 
 ```
 [INFO] 開始爬「環亞物業拍賣網頁」，搵到 3 個拍賣日
-[INFO] 環亞物業拍賣網頁 2026-12-17：攞到 59 個盤（新 12 個）
+[INFO] 環亞物業拍賣網頁 2026-12-17：攞到 59 個盤（攞相 12 個）
 [WARN] 忠誠地產網頁 cid=900 第 3 行解析唔到，跳過：<reason>
 [INFO] Post 咗 IG：北角馬寶道33號寶馬花園1座9字樓A單位（media id 1789...）
 [WARN] IG Post 爆咗上限，今次停手，仲有 23 個盤等下次再 Post
-[ERROR] 連接唔到數據庫 auction.db：<reason>
+[ERROR] 連接唔到數據庫 data/auction.db：<reason>
 ```
 
 ## Testing

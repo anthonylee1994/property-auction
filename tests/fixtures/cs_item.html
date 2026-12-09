@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+<!-- Required meta tags -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="../css/bootstrap.css">
+<link rel="stylesheet" href="../css/style.css?v=1695708793">
+<link rel="stylesheet" href="../css/style_adj.css?v=1695708794">
+<link rel="stylesheet" href="../css/aos.css">
+<!-- carousel CSS -->
+<link rel="stylesheet" href="../css/owl.carousel.css">
+<link rel="stylesheet" href="../css/owl.theme.default.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="shortcut icon" href="../images/favicon-icon.png">
+<title>C S Property Group</title><!-- Slick Slider -->
+<link rel="stylesheet" type="text/css" href="../css/slick.css">
+<link rel="stylesheet" type="text/css" href="../css/slick-theme.css">
+
+<link href="../fancybox_v2/jquery.fancybox.css?v=2.1.5" rel="stylesheet" type="text/css" media="screen" />
+<style>
+.product-gallery-img img { aspect-ratio: 4 / 3 ; object-fit: contain; width: 100%; }
+</style>
+</head>
+<body>
+<style>
+    
+.social-icon { display: inline-block; }
+.social-icon ul { display: inline-block; }
+.social-icon ul li { display: inline-block; margin-right: 10px; }
+.social-icon ul li img { max-width: 30px; }
+
+
+@media only screen and (max-width: 767px) {
+    .language-select-box .social-icon { display: none; }
+}
+</style>
+<div class="container-fluid header-section">
+    <div class="container">
+        <div class="row align-items-center logo-row">
+            <div class="col-md-3">
+                <div class="top-logo"><a href="index.php"><img src="../images/logo.png"   class="img-fluid" alt=""></a></div>
+            </div>
+            <div class="col-md-9">
+                <div class="language-select-box">
+                    <div class="social-icon">
+                        <ul>
+                                                        <li><a target="_blank" href="https://www.facebook.com/C-S-Group-1537892253168715/"><img src="../images/icon1.png" class="img-fluid" alt=""></a></li>
+                                                                                    <li><a target="_blank" href="https://www.instagram.com/cs_auction/"><img src="../images/icon2.png" class="img-fluid" alt=""></a></li>
+                                                                                    <li><a target="_blank" href="https://www.youtube.com/@忠誠銀主法院令及筍盤"><img src="../images/icon3.png" class="img-fluid" alt=""></a></li>
+                                                                                    <li><a target="_blank" href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI3MDM1MDY5Mw==&amp;mid=100000066&amp;idx=1&amp;sn=f9802ea710805e271f"><img src="../images/icon4.png" class="img-fluid" alt=""></a></li>
+                                                    </ul>
+                    </div>
+                    <div class="language-select-icon"><img src="../images/language-icon.png" class="img-fluid" alt=""></div>
+                    <div class="language-select-box-row">
+                        <select name="language" id="language-box" onchange='location.href=$(this).val();' >
+                            <option value="/en/auction_details.php?id=11600"  >ENG</option>
+                            <option value="/tc/auction_details.php?id=11600"  selected  >繁體</option>
+                            <option value="/sc/auction_details.php?id=11600"  >简体</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mobile-menu wrapper-menu">
+                    <div class="menu-bar">
+                        <nav class="nav_area">
+                            <label class="toggle" onclick=""><i class="fa fa-bars"></i></label>
+                            <ul class="menu">
+                                                                        <li class="menu-item-has-children "><a href="index.php">首頁</a></li>
+                                                                                <li class="menu-item-has-children "><a href="content.php?wid=100">公司概覽</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="content.php?wid=100">集團簡介</a></li>
+                                                                                                        <li><a href="content.php?wid=103">發展里程</a></li>
+                                                                                                        <li><a href="content.php?wid=106">測量行管理層</a></li>
+                                                                                                        <li><a href="content.php?wid=109">拍賣行管理層</a></li>
+                                                                                                        <li><a href="content.php?wid=112">客戶名單</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                                <li class="menu-item-has-children "><a href="auction.php?wid=7">拍賣</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="auction.php?wid=82">每期拍賣</a></li>
+                                                                                                        <li><a href="content.php?wid=85">物業拍賣</a></li>
+                                                                                                        <li><a href="mortgage_property.php?wid=88">銀主/獨家</a></li>
+                                                                                                        <li><a href="mortgage_property.php?wid=91">筍盤推介</a></li>
+                                                                                                        <li><a href="sell_a_property.php?wid=94">網上放售</a></li>
+                                                                                                        <li><a href="content.php?wid=97">機械及動產拍賣</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                                <li class="menu-item-has-children "><a href="content.php?wid=67">測量及估價</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="content.php?wid=67">物業估價服務</a></li>
+                                                                                                        <li><a href="content.php?wid=70">項目策劃及發展顧問</a></li>
+                                                                                                        <li><a href="content.php?wid=73">建築顧問服務</a></li>
+                                                                                                        <li><a href="content.php?wid=76">租務管理及維修服務</a></li>
+                                                                                                        <li><a href="content.php?wid=79">移民估價</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                                <li class="menu-item-has-children "><a href="property.php?wid=13">物業代理</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="property.php?wid=55">樓盤查詢</a></li>
+                                                                                                        <li><a href="sell_a_property.php?wid=61">網上放盤</a></li>
+                                                                                                        <li><a href="calculator.php?wid=64">按揭轉介</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                                <li class="menu-item-has-children "><a href="content.php?wid=49">中國房地產</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="content.php?wid=49">房地產評估</a></li>
+                                                                                                        <li><a href="content.php?wid=52">物業管理服務</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                                <li class="menu-item-has-children "><a href="news.php?wid=19&cid=1">最新消息</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="news.php?wid=43&cid=1">地產新聞</a></li>
+                                                                                                        <li><a href="news.php?wid=46&cid=4">公司資訊</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                                <li class="menu-item-has-children  contact "><a href="content.php?wid=34">聯絡我們</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="content.php?wid=34">聯絡我們</a></li>
+                                                                                                        <li><a href="content.php?wid=37">服務查詢</a></li>
+                                                                                                        <li><a href="content.php?wid=40">就業機會</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                        <!-- <li class="menu-item-has-children"><a href="">Index </a> </li>
+                                <li class="menu-item-has-children"><a href="">Profile</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                    <ul class="sub-menu">
+                                        <li><a href="#">Sub Menu 1</a></li>
+                                        <li><a href="#">Sub Menu 2</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children"><a href="">Auction</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                    <ul class="sub-menu">
+                                        <li><a href="#">Sub Menu 1</a></li>
+                                        <li><a href="#">Sub Menu 2</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children"><a href="#">Valuation</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                    <ul class="sub-menu">
+                                        <li><a href="#">Sub Menu 1</a></li>
+                                        <li><a href="#">Sub Menu 2</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children"><a href="">Agency</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                    <ul class="sub-menu">
+                                        <li><a href="#">Sub Menu 1</a></li>
+                                        <li><a href="#">Sub Menu 2</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children"><a href="">China Div.</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                    <ul class="sub-menu">
+                                        <li><a href="#">Sub Menu 1</a></li>
+                                        <li><a href="#">Sub Menu 2</a></li>
+                                </ul>
+                                </li>
+                                <li class="menu-item-has-children"><a href="">News & Info. </a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                    <ul class="sub-menu">
+                                        <li><a href="#">Sub Menu 1</a></li>
+                                        <li><a href="#">Sub Menu 2</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children contact"><a href="">Contact Us</a> </li> -->
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="container-fluid baner-section">
+    <div class="baner-wrapper"><img src="../images/baner2.jpg" class="img-fluid"  alt=""></div>
+    <div class="banertitle">
+        <div class="container">
+            <h3 data-aos="zoom-in"></h3>
+        </div>
+    </div>
+</div>
+<style>
+.product-gallery-img img { aspect-ratio: 4 / 3 ; object-fit: contain; width: 100%; }
+</style>
+
+<div class="container-fluid content-section">
+    <div class="container">
+        <div class="coming-auctions-details-row" id="printContent">
+            <div class="row content-heading align-items-center details-pagess">
+                <div class="col-md-8">
+                    <div class="content-heading-title">
+                        <h3></h3>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="select-box">
+                        <select class="form-select"                         onchange='location.href="auction.php?&cid="+$(this).val();'
+                        aria-label="Default select example">
+                            <option value="">請選擇日期</option>
+                                                                <option value="897" >2-12-2026</option>
+                                                                        <option value="900" >9-12-2026</option>
+                                                                        <option value="903" >16-12-2026</option>
+                                                                        <option value="906" >23-12-2026</option>
+                                                                        <option value="909" >30-12-2026</option>
+                                                            </select>
+                    </div>
+                </div>
+            </div>
+            <div class="address-details">
+                <div class="map-icon"><i class="fa fa-map-marker" aria-hidden="true"></i></div>
+                <p>香港北角電氣道96號3字樓連露台。  (唐四樓)  <br>  (租期 1/3/2026 至28/2/2028 租金$45000)</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="product-gallery-slider" data-aos="fade-up" data-aos-delay="300">
+                        <div class="product-galleryslider">
+                                                                <div class="product-gallery-img">
+                                        <a href='../attachment/2026-10/17930652412ip7H.jpeg' rel="product" class="fancy"><img src="../attachment/2026-10/inner/inner_17930652412ip7H.jpeg" class="img-fluid" alt=""></a>
+                                    </div>
+                                                                        <div class="product-gallery-img">
+                                        <a href='../attachment/2026-10/1793065242PBPJG.jpeg' rel="product" class="fancy"><img src="../attachment/2026-10/inner/inner_1793065242PBPJG.jpeg" class="img-fluid" alt=""></a>
+                                    </div>
+                                                                        <div class="product-gallery-img">
+                                        <a href='../attachment/2026-10/1793065242JgXBv.jpeg' rel="product" class="fancy"><img src="../attachment/2026-10/inner/inner_1793065242JgXBv.jpeg" class="img-fluid" alt=""></a>
+                                    </div>
+                                                                        <div class="product-gallery-img">
+                                        <a href='../attachment/2026-12/1796287875Af0f2.jpeg' rel="product" class="fancy"><img src="../attachment/2026-12/inner/inner_1796287875Af0f2.jpeg" class="img-fluid" alt=""></a>
+                                    </div>
+                                                                        <div class="product-gallery-img">
+                                        <a href='../attachment/2026-12/1796287876XHRL2.jpeg' rel="product" class="fancy"><img src="../attachment/2026-12/inner/inner_1796287876XHRL2.jpeg" class="img-fluid" alt=""></a>
+                                    </div>
+                                                                        <div class="product-gallery-img">
+                                        <a href='../attachment/2026-12/1796287877VfIAK.jpeg' rel="product" class="fancy"><img src="../attachment/2026-12/inner/inner_1796287877VfIAK.jpeg" class="img-fluid" alt=""></a>
+                                    </div>
+                                                                        <div class="product-gallery-img">
+                                        <a href='../attachment/2026-12/1796287877KH5FK.jpeg' rel="product" class="fancy"><img src="../attachment/2026-12/inner/inner_1796287877KH5FK.jpeg" class="img-fluid" alt=""></a>
+                                    </div>
+                                                                        <div class="product-gallery-img">
+                                        <a href='../attachment/2026-12/1796287877fgGW6.jpeg' rel="product" class="fancy"><img src="../attachment/2026-12/inner/inner_1796287877fgGW6.jpeg" class="img-fluid" alt=""></a>
+                                    </div>
+                                                                        <div class="product-gallery-img">
+                                        <a href='../attachment/2026-12/1796287878WGymF.jpeg' rel="product" class="fancy"><img src="../attachment/2026-12/inner/inner_1796287878WGymF.jpeg" class="img-fluid" alt=""></a>
+                                    </div>
+                                                            </div>
+                        <div class="product-gallery-thumb">
+                                                                <div class="product-gallery-img"><img src="../attachment/2026-10/thumb/thumb_17930652412ip7H.jpeg" class="img-fluid" alt=""> </div>
+                                                                        <div class="product-gallery-img"><img src="../attachment/2026-10/thumb/thumb_1793065242PBPJG.jpeg" class="img-fluid" alt=""> </div>
+                                                                        <div class="product-gallery-img"><img src="../attachment/2026-10/thumb/thumb_1793065242JgXBv.jpeg" class="img-fluid" alt=""> </div>
+                                                                        <div class="product-gallery-img"><img src="../attachment/2026-12/thumb/thumb_1796287875Af0f2.jpeg" class="img-fluid" alt=""> </div>
+                                                                        <div class="product-gallery-img"><img src="../attachment/2026-12/thumb/thumb_1796287876XHRL2.jpeg" class="img-fluid" alt=""> </div>
+                                                                        <div class="product-gallery-img"><img src="../attachment/2026-12/thumb/thumb_1796287877VfIAK.jpeg" class="img-fluid" alt=""> </div>
+                                                                        <div class="product-gallery-img"><img src="../attachment/2026-12/thumb/thumb_1796287877KH5FK.jpeg" class="img-fluid" alt=""> </div>
+                                                                        <div class="product-gallery-img"><img src="../attachment/2026-12/thumb/thumb_1796287877fgGW6.jpeg" class="img-fluid" alt=""> </div>
+                                                                        <div class="product-gallery-img"><img src="../attachment/2026-12/thumb/thumb_1796287878WGymF.jpeg" class="img-fluid" alt=""> </div>
+                                                            </div>
+                    </div>
+                    <div class="img-gallery-info" data-aos="fade-up" data-aos-delay="400">
+                        <p>
+                            廣告日期: 2026-12-16                            <br>
+                            拍賣日期: 16-12-2026                            <br>
+                            物業編號: 26121601                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
+                    <div class="contact-plan-box">
+                                                <div class="contact-plan">
+                            <div class="contact-plan-info">
+                                <h3>用途</h3>
+                            </div>
+                            <div class="contact-plan-info">
+                                <h3><span>住宅</span></h3>
+                            </div>
+                        </div>
+                                                                        <div class="contact-plan">
+                            <div class="contact-plan-info">
+                                <h3>睇樓時間</h3>
+                            </div>
+                            <div class="contact-plan-info">
+                                <h3><span>連約</span></h3>
+                            </div>
+                        </div>
+                                                                                                <div class="contact-plan">
+                            <div class="contact-plan-info">
+                                <h3>實用面積 (約) <br>(平方呎)</h3>
+                            </div>
+                            <div class="contact-plan-info">
+                                <h3><span>1130</span></h3>
+                            </div>
+                        </div>
+                                                                        <div class="contact-plan">
+                            <div class="contact-plan-info">
+                                <h3>開價(萬)</h3>
+                            </div>
+                            <div class="contact-plan-info">
+                                <h3><span>680</span></h3>
+                            </div>
+                        </div>
+                                                <div class="contact-plan">
+                            <div class="contact-plan-info">
+                                <h3>聯絡</h3>
+                            </div>
+                            <div class="contact-plan-info">
+                                <ul>
+                                                                                <li><a style="color: black;" href="tel:98331884<br>">98331884<br></a> 
+                                            (鄭先生)<img style="cursor: pointer;"
+                                            onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+                                            src="../images/whatsapp-icon.png" class="img-fluid" alt=""></li>
+                                                                            </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="print-btn"> 
+                        <a id="btnPrint" data-value=""
+                        href="#"><img src="../images/print-icon.png" class="img-fluid" alt="">列印</a> 
+                                                    <a class="fancy_floor_plan" href="../attachment/floor_plan/1780473921A8wfO.jpg"><img src="../images/floor-icon.png" class="img-fluid" alt="">平面圖</a> 
+                                                </div>
+                </div>
+                <div class="notes-text" data-aos="fade-up" data-aos-delay="500">
+                    <p class="text-justify"><span>注 意 事 項:</span>所 有 競 投 者 應 委 託 其 代 表 律 師 在 拍 賣 前 對 其 競 投 物 業 之 業 權 及 契 據 進 行 查 察 。 競 投 者 如 未 經 查 察 而 在 拍 賣 會 競 投 物 業 應 自 行 承 擔其 風 險 ， 任 何 買 家 於 拍 賣 員 落 鎚 後 必 須 接 受 其 競 投 物 業 之 業 權 及 契 據 並 不 能 對 其 物 業 之 業 權 及 契 據 進 行 質 詢 。 而 物 業 之 有 關 契 據 ， 在 拍 賣 前 可 在 賣 方 律 師 樓 供 買 家 查 閱 。 再 者 ， 競 投 者 應 在 競 投 前 對 其 競 投 之 物 業 已 進 行 視 察 並 滿 意 物 業 之 狀 況 才 作 出 競 投 ， 賣 方 並 不 保 證 該 物 業 並 無 違 例 之 建 築 ， 加 建 或 改 建 ， 亦 不 保 證 物 業 之 興 建 附 合 建 築 物 條 例 ， 買 家 不 得 對 物 業 之 違 例 建 築 ， 加 建 或 改 建 進 行 質 詢 或 藉 詞 拒 絕 交 易 。 物 業 次 序 或 有 所 調 動 ， 請 各 界 人 仕 預 早 到 場 。</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="map-section" data-aos="fade-up" data-aos-delay="400">
+                        <div class="map-heading">
+                            <h3>位置圖</h3>
+                        </div>
+                        <div class="mapimg"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.820336623005!2d114.18922997569334!3d22.284794579697706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x340401002166469d%3A0x4e3702eb9b233d4!2z6YqF6ZG854Gj6Zu75rCj6YGTOTbomZ_pm7vmsKPpgZM5NuiZnw!5e0!3m2!1szh-TW!2shk!4v1780473911875!5m2!1szh-TW!2shk" width="100%" WWWWW="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="map-section videsos-section" data-aos="fade-up" data-aos-delay="600">
+                        <div class="map-heading">
+                            <h3>物業短片</h3>
+                        </div>
+                        <!-- <div class="mapimg"><img src="../images/video-img.jpg" class="img-fluid" alt=""></div> -->
+                        <div class="mapimg"></div>
+                    </div>
+                </div>
+                                <div class="back-btn two"><a href="auction.php?&cid=903"><img src="../images/back-icon.png" class="img-fluid" alt="">返回</a></div>
+            </div>
+        </div>
+    </div>
+</div><style>
+
+@media (min-width:1200px) {
+    .footer-section .foot-menu .row { display: inline-block; font-size: 0px; }
+    .footer-section .foot-menu .row .col-xl-2 { vertical-align: top; float: left; }
+}
+</style>
+<div class="container-fluid footer-section">
+    <div class="container foot-menu">
+        <div class="row" xxclass="XXXrow d-inline-block" xxstyle="font-size:0;">
+                                <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='content.php?wid=100'><h3>公司概覽</h3></a>
+                                                            <ul>
+                                                                            <li><a href="content.php?wid=100">集團簡介</a></li>
+                                                                                <li><a href="content.php?wid=103">發展里程</a></li>
+                                                                                <li><a href="content.php?wid=106">測量行管理層</a></li>
+                                                                                <li><a href="content.php?wid=109">拍賣行管理層</a></li>
+                                                                                <li><a href="content.php?wid=112">客戶名單</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='auction.php?wid=7'><h3>拍賣</h3></a>
+                                                            <ul>
+                                                                            <li><a href="auction.php?wid=82">每期拍賣</a></li>
+                                                                                <li><a href="content.php?wid=85">物業拍賣</a></li>
+                                                                                <li><a href="mortgage_property.php?wid=88">銀主/獨家</a></li>
+                                                                                <li><a href="mortgage_property.php?wid=91">筍盤推介</a></li>
+                                                                                <li><a href="sell_a_property.php?wid=94">網上放售</a></li>
+                                                                                <li><a href="content.php?wid=97">機械及動產拍賣</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='content.php?wid=67'><h3>測量及估價</h3></a>
+                                                            <ul>
+                                                                            <li><a href="content.php?wid=67">物業估價服務</a></li>
+                                                                                <li><a href="content.php?wid=70">項目策劃及發展顧問</a></li>
+                                                                                <li><a href="content.php?wid=73">建築顧問服務</a></li>
+                                                                                <li><a href="content.php?wid=76">租務管理及維修服務</a></li>
+                                                                                <li><a href="content.php?wid=79">移民估價</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='property.php?wid=13'><h3>物業代理</h3></a>
+                                                            <ul>
+                                                                            <li><a href="property.php?wid=55">樓盤查詢</a></li>
+                                                                                <li><a href="property.php?wid=58">租售推介</a></li>
+                                                                                <li><a href="sell_a_property.php?wid=61">網上放盤</a></li>
+                                                                                <li><a href="calculator.php?wid=64">按揭轉介</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='content.php?wid=49'><h3>中國房地產</h3></a>
+                                                            <ul>
+                                                                            <li><a href="content.php?wid=49">房地產評估</a></li>
+                                                                                <li><a href="content.php?wid=52">物業管理服務</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='news.php?wid=19&cid=1'><h3>最新消息</h3></a>
+                                                            <ul>
+                                                                            <li><a href="news.php?wid=43&cid=1">地產新聞</a></li>
+                                                                                <li><a href="news.php?wid=46&cid=4">公司資訊</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='content.php?wid=34'><h3>聯絡我們</h3></a>
+                                                            <ul>
+                                                                            <li><a href="content.php?wid=34">聯絡我們</a></li>
+                                                                                <li><a href="content.php?wid=37">服務查詢</a></li>
+                                                                                <li><a href="content.php?wid=40">就業機會</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='content.php?wid=28'><h3>重要聲明</h3></a>
+                                                            <ul>
+                                                                            <li><a href="content.php?wid=28">免責聲明</a></li>
+                                                                                <li><a href="content.php?wid=31">私隱政策</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                            </div>
+    </div>
+    <!-- <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="row">
+                <div class="col-md-4">
+                    <div class="footer-info">
+                    <h3>Profile </h3>
+                    <ul>
+                        <li><a href="#">Corporate Profile</a></li>
+                        <li><a href="#">Milestone</a></li>
+                        <li><a href="#">C S Surveyors Ltd. Management Profile</a></li>
+                        <li><a href="#">C S Auctioneers Ltd. Management Profile</a></li>
+                        <li><a href="#">List of Clients</a></li>
+                    </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="footer-info">
+                    <h3>Auction </h3>
+                    <ul>
+                        <li><a href="#">Coming Auctions</a></li>
+                        <li><a href="#">Property Auction</a></li>
+                        <li><a href="#">Mortgagee Properties / Exclusive Listings</a></li>
+                        <li><a href="#">Best Buy</a></li>
+                        <li><a href="#">Sell a Property</a></li>
+                        <li><a href="#">Chattles and Machinery</a></li>
+                    </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="footer-info">
+                    <h3>Valuation</h3>
+                    <ul>
+                        <li><a href="#">Property Valuation</a></li>
+                        <li><a href="#">Project Planning & <br>
+                        Management Consultancy</a></li>
+                        <li><a href="#">Building Consultancy</a></li>
+                        <li><a href="#">Tenancy Management</a></li>
+                        <li><a href="#">Mandatory Building Inspection</a></li>
+                    </ul>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="row">
+                <div class="col-md-4">
+                    <div class="footer-info">
+                    <h3>Agency </h3>
+                    <ul>
+                        <li><a href="#">Find a Property</a></li>
+                        <li><a href="#">Best Buy and Best Rent</a></li>
+                        <li><a href="#">Sell a Property</a></li>
+                        <li><a href="#">Mortgage Referral</a></li>
+                    </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="footer-info">
+                    <h3>China Div. </h3>
+                    <ul>
+                        <li><a href="#">Property Valuation</a></li>
+                        <li><a href="#">Property Management</a></li>
+                    </ul>
+                    </div>
+                    <div class="footer-info footer-info-bottom">
+                    <h3>News & Info.</h3>
+                    <ul>
+                        <li><a href="#">Property News</a></li>
+                        <li><a href="#">Company News</a></li>
+                    </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="footer-info">
+                    <h3>Contact Us </h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Enquiries</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                    </div>
+                    <div class="footer-info footer-info-bottom">
+                    <h3>Important  Statements</h3>
+                    <ul>
+                        <li><a href="#">Disclaimer</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div> -->
+    <div class="copyright-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="footer-icon-logo-box">
+                        <div class="footer-logo"><a href="#"><img src="../images/logo.png" class="img-fluid"  alt=""></a></div>
+                        <div class="footer-icon">
+                        <ul>
+                                                        <li><a target="_blank" href="https://www.facebook.com/C-S-Group-1537892253168715/"><img src="../images/icon1.png" class="img-fluid" alt=""></a></li>
+                                                                                    <li><a target="_blank" href="https://www.instagram.com/cs_auction/"><img src="../images/icon2.png" class="img-fluid" alt=""></a></li>
+                                                                                    <li><a target="_blank" href="https://www.youtube.com/@忠誠銀主法院令及筍盤"><img src="../images/icon3.png" class="img-fluid" alt=""></a></li>
+                                                                                    <li><a target="_blank" href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI3MDM1MDY5Mw==&amp;mid=100000066&amp;idx=1&amp;sn=f9802ea710805e271f"><img src="../images/icon4.png" class="img-fluid" alt=""></a></li>
+                                                    </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="copyright-info">
+                        <p>© 2026 C S Property Group 忠誠地產集團. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+
+@media only screen and (max-width: 767px) {
+    .footer-icon-logo-box .footer-logo { margin-bottom: 0; }
+    .footer-icon {
+        position: fixed;
+        background-color: white;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+    }
+    .footer-icon ul li { padding: 10px; }
+    .copyright-section {
+        margin-bottom: 50px;
+    }
+}
+</style><script src="https://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js"></script> 
+<script src="../js/bootstrap.js"></script> 
+<script src="../js/aos.js"></script> 
+<script src="../js/owl.carousel.js"></script> 
+<script src="../js/custom.js"></script><script src="../fancybox_v2/jquery.mousewheel-3.0.6.pack.js" type="text/javascript"></script>
+<script src="../fancybox_v2/jquery.fancybox.js?v=2.1.5" type="text/javascript"></script>
+<script src="../js/slick.min.js"></script> 
+<script>
+$('.product-galleryslider').slick({
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    arrows: false,
+    dots:false,
+    fade: true,
+    asNavFor: '.product-gallery-thumb'
+});
+$('.product-gallery-thumb').slick({
+    slidesToShow:5,
+    slidesToScroll: 1,
+    asNavFor: '.product-galleryslider',
+    arrows:true,
+    dots: false,
+    focusOnSelect: true,
+});
+</script>
+<script>
+$(document).ready(function() {
+
+    $('a.fancy').fancybox();
+
+    $('.fancy_floor_plan').fancybox();
+
+	$('#btnPrint').on('click', function(e)
+	{
+		// var printContents = document.getElementById("printContent").innerHTML;
+		// var originalContents = document.body.innerHTML;
+
+		// document.body.innerHTML = printContents;
+
+		window.print();
+
+		// document.body.innerHTML = originalContents;
+	});
+
+});
+
+</script></body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "cron": [
+    {
+      "command": "property-auction",
+      "schedule": "0 * * * *"
+    }
+  ]
+}

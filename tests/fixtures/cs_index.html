@@ -1,0 +1,2701 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+<!-- Required meta tags -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="../css/bootstrap.css">
+<link rel="stylesheet" href="../css/style.css?v=1695708793">
+<link rel="stylesheet" href="../css/style_adj.css?v=1695708794">
+<link rel="stylesheet" href="../css/aos.css">
+<!-- carousel CSS -->
+<link rel="stylesheet" href="../css/owl.carousel.css">
+<link rel="stylesheet" href="../css/owl.theme.default.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="shortcut icon" href="../images/favicon-icon.png">
+<title>C S Property Group</title></head>
+<body>
+<style>
+    
+.social-icon { display: inline-block; }
+.social-icon ul { display: inline-block; }
+.social-icon ul li { display: inline-block; margin-right: 10px; }
+.social-icon ul li img { max-width: 30px; }
+
+
+@media only screen and (max-width: 767px) {
+    .language-select-box .social-icon { display: none; }
+}
+</style>
+<div class="container-fluid header-section">
+    <div class="container">
+        <div class="row align-items-center logo-row">
+            <div class="col-md-3">
+                <div class="top-logo"><a href="index.php"><img src="../images/logo.png"   class="img-fluid" alt=""></a></div>
+            </div>
+            <div class="col-md-9">
+                <div class="language-select-box">
+                    <div class="social-icon">
+                        <ul>
+                                                        <li><a target="_blank" href="https://www.facebook.com/C-S-Group-1537892253168715/"><img src="../images/icon1.png" class="img-fluid" alt=""></a></li>
+                                                                                    <li><a target="_blank" href="https://www.instagram.com/cs_auction/"><img src="../images/icon2.png" class="img-fluid" alt=""></a></li>
+                                                                                    <li><a target="_blank" href="https://www.youtube.com/@忠誠銀主法院令及筍盤"><img src="../images/icon3.png" class="img-fluid" alt=""></a></li>
+                                                                                    <li><a target="_blank" href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI3MDM1MDY5Mw==&amp;mid=100000066&amp;idx=1&amp;sn=f9802ea710805e271f"><img src="../images/icon4.png" class="img-fluid" alt=""></a></li>
+                                                    </ul>
+                    </div>
+                    <div class="language-select-icon"><img src="../images/language-icon.png" class="img-fluid" alt=""></div>
+                    <div class="language-select-box-row">
+                        <select name="language" id="language-box" onchange='location.href=$(this).val();' >
+                            <option value="/en/auction.php?"  >ENG</option>
+                            <option value="/tc/auction.php?"  selected  >繁體</option>
+                            <option value="/sc/auction.php?"  >简体</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mobile-menu wrapper-menu">
+                    <div class="menu-bar">
+                        <nav class="nav_area">
+                            <label class="toggle" onclick=""><i class="fa fa-bars"></i></label>
+                            <ul class="menu">
+                                                                        <li class="menu-item-has-children "><a href="index.php">首頁</a></li>
+                                                                                <li class="menu-item-has-children "><a href="content.php?wid=100">公司概覽</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="content.php?wid=100">集團簡介</a></li>
+                                                                                                        <li><a href="content.php?wid=103">發展里程</a></li>
+                                                                                                        <li><a href="content.php?wid=106">測量行管理層</a></li>
+                                                                                                        <li><a href="content.php?wid=109">拍賣行管理層</a></li>
+                                                                                                        <li><a href="content.php?wid=112">客戶名單</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                                <li class="menu-item-has-children "><a href="auction.php?wid=7">拍賣</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="auction.php?wid=82">每期拍賣</a></li>
+                                                                                                        <li><a href="content.php?wid=85">物業拍賣</a></li>
+                                                                                                        <li><a href="mortgage_property.php?wid=88">銀主/獨家</a></li>
+                                                                                                        <li><a href="mortgage_property.php?wid=91">筍盤推介</a></li>
+                                                                                                        <li><a href="sell_a_property.php?wid=94">網上放售</a></li>
+                                                                                                        <li><a href="content.php?wid=97">機械及動產拍賣</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                                <li class="menu-item-has-children "><a href="content.php?wid=67">測量及估價</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="content.php?wid=67">物業估價服務</a></li>
+                                                                                                        <li><a href="content.php?wid=70">項目策劃及發展顧問</a></li>
+                                                                                                        <li><a href="content.php?wid=73">建築顧問服務</a></li>
+                                                                                                        <li><a href="content.php?wid=76">租務管理及維修服務</a></li>
+                                                                                                        <li><a href="content.php?wid=79">移民估價</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                                <li class="menu-item-has-children "><a href="property.php?wid=13">物業代理</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="property.php?wid=55">樓盤查詢</a></li>
+                                                                                                        <li><a href="sell_a_property.php?wid=61">網上放盤</a></li>
+                                                                                                        <li><a href="calculator.php?wid=64">按揭轉介</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                                <li class="menu-item-has-children "><a href="content.php?wid=49">中國房地產</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="content.php?wid=49">房地產評估</a></li>
+                                                                                                        <li><a href="content.php?wid=52">物業管理服務</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                                <li class="menu-item-has-children "><a href="news.php?wid=19&cid=1">最新消息</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="news.php?wid=43&cid=1">地產新聞</a></li>
+                                                                                                        <li><a href="news.php?wid=46&cid=4">公司資訊</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                                <li class="menu-item-has-children  contact "><a href="content.php?wid=34">聯絡我們</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                            <ul class="sub-menu">
+                                                                                                    <li><a href="content.php?wid=34">聯絡我們</a></li>
+                                                                                                        <li><a href="content.php?wid=37">服務查詢</a></li>
+                                                                                                        <li><a href="content.php?wid=40">就業機會</a></li>
+                                                                                                </ul>
+                                            </li>
+                                                                        <!-- <li class="menu-item-has-children"><a href="">Index </a> </li>
+                                <li class="menu-item-has-children"><a href="">Profile</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                    <ul class="sub-menu">
+                                        <li><a href="#">Sub Menu 1</a></li>
+                                        <li><a href="#">Sub Menu 2</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children"><a href="">Auction</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                    <ul class="sub-menu">
+                                        <li><a href="#">Sub Menu 1</a></li>
+                                        <li><a href="#">Sub Menu 2</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children"><a href="#">Valuation</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                    <ul class="sub-menu">
+                                        <li><a href="#">Sub Menu 1</a></li>
+                                        <li><a href="#">Sub Menu 2</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children"><a href="">Agency</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                    <ul class="sub-menu">
+                                        <li><a href="#">Sub Menu 1</a></li>
+                                        <li><a href="#">Sub Menu 2</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children"><a href="">China Div.</a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                    <ul class="sub-menu">
+                                        <li><a href="#">Sub Menu 1</a></li>
+                                        <li><a href="#">Sub Menu 2</a></li>
+                                </ul>
+                                </li>
+                                <li class="menu-item-has-children"><a href="">News & Info. </a><span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                                    <ul class="sub-menu">
+                                        <li><a href="#">Sub Menu 1</a></li>
+                                        <li><a href="#">Sub Menu 2</a></li>
+                                    </ul>
+                                </li>
+                                <li class="menu-item-has-children contact"><a href="">Contact Us</a> </li> -->
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div><div class="container-fluid baner-section">
+    <div class="baner-wrapper"><img src="../images/baner2.jpg" class="img-fluid"  alt=""></div>
+    <div class="banertitle">
+        <div class="container">
+            <h3 data-aos="zoom-in"></h3>
+        </div>
+    </div>
+</div>
+<div class="container-fluid content-section">
+    <div class="container">
+        <style>
+.header-section,
+body { min-width: 1000px; }
+
+.coming-auction-box-img,
+.coming-auction-box-img img { aspect-ratio: 4 / 3 ; }
+.coming-auction-box-img img { width: 100%; object-fit: cover; }
+
+.auction_sub_title p { padding-bottom: 0; margin-bottom: 0;}
+table.tb_auction { font-size: 14px; }
+table.tb_auction th { text-align: center; }
+table.tb_auction td { text-align: center; }
+</style>
+
+<div class="row">
+		<div class="col-md-12" data-aos="fade-up" data-aos-delay="500">
+		<div class="row content-heading align-items-center">
+			<div class="col-md-6">
+				<div class="content-heading-title">
+					<h3></h3>
+				</div>
+			</div>
+			<div class="col-md-6">
+				<div class="select-box">
+					<select class="form-select" 					onchange='location.href="auction.php?&cid="+$(this).val();'
+					aria-label="Default select example">
+						<option value="">請選擇日期</option>
+														<option value="897" >2-12-2026</option>
+																<option value="900" >9-12-2026</option>
+																<option value="903" >16-12-2026</option>
+																<option value="906" >23-12-2026</option>
+																<option value="909" >30-12-2026</option>
+													</select>
+				</div>
+			</div>
+		</div>
+		<div class="row auction-box-row">
+								<div class="col-12 mb-5">
+						<div class="auction_sub_title mb-3"><p style="text-align: center;"><strong>承銀主、業主、遺產承辦人命及法院令 </strong><strong>公開拍賣</strong></p>
+
+<p style="text-align: center;"><strong>茲定於 2/1</strong><strong>2/2026&nbsp;(</strong><strong>星期三) </strong><strong>下午3</strong><strong>時正</strong></p>
+
+<p style="text-align: center;"><strong>香港中環德輔道中84-86</strong><strong>號章記大廈３樓Ａ室</strong></p>
+
+<p style="text-align: center;"><strong>(</strong><strong>除拍賣前收回及售出外)</strong></p>
+
+<p style="text-align: center;"><strong>除特別標明外，所有物業均交吉出售</strong><strong>。</strong></p></div>
+													<div xstyle="width: 100%; overflow: auto;">
+								<table border="1" cellspacing="1" cellpadding="5" class="tb_auction">
+									<tr>
+										<th nowrap style="width: 40px;">編號</th>
+										<th nowrap style="min-width: 200px;">物業名稱</th>
+										<th nowrap style="min-width: 60px;">用途</th>
+										<th nowrap>建築面積(約) <br>(平方呎)</th>
+										<th nowrap>實用面積 (約) <br>(平方呎)</th>
+										<th nowrap>開價(萬)</th>
+										<th nowrap style="min-width: 90px;">睇樓時間</th>
+										<th nowrap>聯絡</th>
+									</tr>
+																			<tr>
+											<td>1</td>
+											<td class="text-left"><a href="auction_details.php?id=12365&wid=">北角馬寶道33號寶馬花園1座9字樓A單位。<br>物業編號 26120202</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>473</td>
+											<td>498</td>
+											<td >28/11 (2-3)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>2</td>
+											<td class="text-left"><a href="auction_details.php?id=12446&wid=">灣仔駱克道348-350號恆發商業大廈14字樓B單位。<br>物業編號 26120205</a></td>
+											<td>非住宅</td>
+											<td>600<br />
+(未核實)</td>
+											<td>---</td>
+											<td>198</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>3</td>
+											<td class="text-left"><a href="auction_details.php?id=12449&wid=">香港德輔道西132-136號德仁大廈8字樓A單位。(遺產承辦人)<br>物業編號 26120206</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>380</td>
+											<td>280</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>4</td>
+											<td class="text-left"><a href="auction_details.php?id=12455&wid=">黃大仙穎竹街8號竹園北邨 桃園樓 (15座) 22字樓 14號單位。 (銀主命)<br>物業編號 26120208</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>443</td>
+											<td>綠表 250</td>
+											<td >23/11 (5-6)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>5</td>
+											<td class="text-left"><a href="auction_details.php?id=12461&wid=">觀塘海濱路139-141號海濱中心15字樓6號單位。<br>物業編號 26120211</a></td>
+											<td>非住宅</td>
+											<td>1510<br />
+(未核實)</td>
+											<td>---</td>
+											<td>270</td>
+											<td >26/11 (2-3)<br />
+30/11 (2-3)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>6</td>
+											<td class="text-left"><a href="auction_details.php?id=12467&wid=">觀塘雲漢街49-61號南寧大樓6字樓D單位 。 (唐7樓) (不提供樓契) (銀主命)<br>物業編號 26120212</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>263</td>
+											<td>120</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>7</td>
+											<td class="text-left"><a href="auction_details.php?id=12407&wid=">佐敦道渡船街220號 順利大廈 B座 4字樓 B5單位。(2份之1業權)<br>物業編號 26120214</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>340</td>
+											<td>---</td>
+											<td >收回</td>
+											<td style="min-width: 100px;">
+											<div> </div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>8</td>
+											<td class="text-left"><a href="auction_details.php?id=12473&wid=">深水埗桂林街75號 7字樓。 (唐8樓) (不提供樓契) (銀主命)<br>物業編號 26120216</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>777</td>
+											<td>185</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>9</td>
+											<td class="text-left"><a href="auction_details.php?id=12476&wid=">大嶼山澄碧邨第9座2字樓A單位。<br>物業編號 26120217</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>1240</td>
+											<td>260</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>10</td>
+											<td class="text-left"><a href="auction_details.php?id=12479&wid=">元朗丈量約份111號地段508號A段 (橫台山新隆圍) 。 (不提供樓契)(銀主命)<br>物業編號 26120218</a></td>
+											<td>非住宅</td>
+											<td>地盤面積<br />
+約1997<br />
+(未核實)</td>
+											<td>---</td>
+											<td>60</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>11</td>
+											<td class="text-left"><a href="auction_details.php?id=12482&wid=">元朗 丈量約份111號地段508號B段 (橫台山新隆圍)  。 (不提供樓契)(銀主命)<br>物業編號 26120219</a></td>
+											<td>非住宅</td>
+											<td>地盤面積<br />
+約1997<br />
+(未核實)</td>
+											<td>---</td>
+											<td>60</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>12</td>
+											<td class="text-left"><a href="auction_details.php?id=12485&wid=">元朗 丈量約份113號地段1305號A段 。 (不提供樓契) (銀主命)<br>物業編號 26120220</a></td>
+											<td>非住宅</td>
+											<td>地盤面積<br />
+約2009<br />
+(未核實)</td>
+											<td>---</td>
+											<td>70</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>13</td>
+											<td class="text-left"><a href="auction_details.php?id=11945&wid=">元朗洪水橋石埗村211號2字樓連露台及天台。   (SS1 of SD of Lot No.309  DD124) (銀主命)<br>物業編號 26120221</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>678 +<br />
+天台625</td>
+											<td>298</td>
+											<td >25/11 (5-6)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>14</td>
+											<td class="text-left"><a href="auction_details.php?id=11942&wid=">元朗朗屏路1號朗屏邨畫屏樓(6座)5字樓18號單位。(銀主命)<br>物業編號 26120222</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>381</td>
+											<td>綠表 128</td>
+											<td >27/11 (5-6)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>15</td>
+											<td class="text-left"><a href="auction_details.php?id=11948&wid=">屯門南龍門路45號富健花園第10座2字樓J單位。(銀主命)<br>物業編號 26120223</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>592</td>
+											<td>綠表 298</td>
+											<td >26/11 (5-6)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>16</td>
+											<td class="text-left"><a href="auction_details.php?id=12488&wid=">屯門海榮路9號萬能閣5字樓528號單位。<br>物業編號 26120224</a></td>
+											<td>非住宅</td>
+											<td>983<br />
+(未核實)</td>
+											<td>---</td>
+											<td>297</td>
+											<td >30/11 (3-4)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>17</td>
+											<td class="text-left"><a href="auction_details.php?id=12410&wid=">沙田馬鞍山西沙路599號銀湖天峰2座60樓F單位連露台。<br>物業編號 26120225</a></td>
+											<td>住宅</td>
+											<td>718</td>
+											<td>544</td>
+											<td>486</td>
+											<td >延期至<br />
+12月16日<br />
+拍賣</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>18</td>
+											<td class="text-left"><a href="auction_details.php?id=12305&wid=">將軍澳日出康城 1期 首都 5座 28字樓RD單位。<br>物業編號 26120231</a></td>
+											<td>住宅</td>
+											<td>943</td>
+											<td>704</td>
+											<td>550</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+										  
+								</table>
+							</div>
+												</div>
+										<div class="col-12 mb-5">
+						<div class="auction_sub_title mb-3"><p style="text-align: center;"><b>承業主、銀主命 及 法院令 公開拍賣</b></p>
+
+<p style="text-align: center;"><b>茲定於 9/12/2026&nbsp;(星期三) 下午3時正</b></p>
+
+<p style="text-align: center;"><b>香港中環德輔道中84-86號章記大廈３樓Ａ室</b></p>
+
+<p style="text-align: center;"><b>(</b><b>除拍賣前收回及售出外)</b></p>
+
+<p style="text-align: center;"><b>除特別標明外，所有物業均交吉出售。</b></p></div>
+													<div xstyle="width: 100%; overflow: auto;">
+								<table border="1" cellspacing="1" cellpadding="5" class="tb_auction">
+									<tr>
+										<th nowrap style="width: 40px;">編號</th>
+										<th nowrap style="min-width: 200px;">物業名稱</th>
+										<th nowrap style="min-width: 60px;">用途</th>
+										<th nowrap>建築面積(約) <br>(平方呎)</th>
+										<th nowrap>實用面積 (約) <br>(平方呎)</th>
+										<th nowrap>開價(萬)</th>
+										<th nowrap style="min-width: 90px;">睇樓時間</th>
+										<th nowrap>聯絡</th>
+									</tr>
+																			<tr>
+											<td>1</td>
+											<td class="text-left"><a href="auction_details.php?id=12320&wid=">香港香港仔大道201號珍寶大廈1字樓8號舖位連平台。(租期1-11-2026至30-10-2028 租金$9000)<br>物業編號 26120901</a></td>
+											<td>非住宅</td>
+											<td>---</td>
+											<td>312<br />
+(未核實)</td>
+											<td>60</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>2</td>
+											<td class="text-left"><a href="auction_details.php?id=12509&wid=">西灣河海晏街11號華昇大廈2字樓C單位。 (銀主命)<br>物業編號 26120902</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>285 +<br />
+平台625</td>
+											<td>250</td>
+											<td >5/12 (1-2)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>3</td>
+											<td class="text-left"><a href="auction_details.php?id=9836&wid=">銅鑼灣軒尼詩道427-429號張寶慶大廈15字樓A單位及B單位。<br>物業編號 26120903</a></td>
+											<td>非住宅</td>
+											<td>合共1294 <br />
+(未核實)</td>
+											<td>---</td>
+											<td>428</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>4</td>
+											<td class="text-left"><a href="auction_details.php?id=12512&wid=">灣仔駱克道161-163及165號恆達樓8字樓B單位。<br>物業編號 26120904</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>354</td>
+											<td>368</td>
+											<td >5/12 (3-4)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>5</td>
+											<td class="text-left"><a href="auction_details.php?id=12515&wid=">九龍大角咀大同新邨埃華街55號大方樓 2字樓8號單位連平台 (2份之1業權)。 (不提供樓契)<br>物業編號 26120905</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>325 +<br />
+平台199</td>
+											<td>85</td>
+											<td >不交吉</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>6</td>
+											<td class="text-left"><a href="auction_details.php?id=12521&wid=">九龍太子道西279號 明寓 2字樓A單位。 (銀主命)<br>物業編號 26120906</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>1310</td>
+											<td>2150</td>
+											<td >4/12 (5-6)<br />
+5/12 (5-6)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>7</td>
+											<td class="text-left"><a href="auction_details.php?id=12530&wid=">長沙灣荔枝角道863號 泓景臺2座61字樓F單位。<br>物業編號 26120907</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>491</td>
+											<td>750</td>
+											<td >5/12 (3-4)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>8</td>
+											<td class="text-left"><a href="auction_details.php?id=12032&wid=">觀塘物華街43號華安大樓6字樓E單位。(唐7樓)(法院令)<br>物業編號 26120908</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>290</td>
+											<td>136</td>
+											<td >7/12 (5-6)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>9</td>
+											<td class="text-left"><a href="auction_details.php?id=12527&wid=">沙田翠田街5-7號金獅花園第1期金麗閣(B座)22字樓3號單位。<br>物業編號 26120909</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>285</td>
+											<td>288</td>
+											<td >28/11 (2-3)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>10</td>
+											<td class="text-left"><a href="auction_details.php?id=12350&wid=">新界青衣青芊街22號青華苑華璇閣(B座)13樓01單位。 (不提供樓契) (法院令)<br>物業編號 26120910</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>351</td>
+											<td>158 (綠表)<br />
+278 (自由)</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>11</td>
+											<td class="text-left"><a href="auction_details.php?id=12524&wid=">青衣楓樹窩路1號翠怡花園5座8字樓F單位。(租期25-3-2026至24-3-2028 租金$15200)<br>物業編號 26120911</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>368</td>
+											<td>360</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>12</td>
+											<td class="text-left"><a href="auction_details.php?id=12518&wid=">葵涌青山公路葵涌段313號天際中心17字樓1702號單位。(12年樓齡)<br>物業編號 26120912</a></td>
+											<td>非住宅</td>
+											<td>796<br />
+(未核實)</td>
+											<td>---</td>
+											<td>239</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+										  
+								</table>
+							</div>
+												</div>
+										<div class="col-12 mb-5">
+						<div class="auction_sub_title mb-3"><p style="text-align: center;"><b>承業主、銀主 及 遺產承辦人 命公開拍賣</b></p>
+
+<p style="text-align: center;"><b>茲定於 16/12/2026&nbsp;(星期三) 下午3時正</b></p>
+
+<p style="text-align: center;"><b>香港中環德輔道中84-86號章記大廈３樓Ａ室</b></p>
+
+<p style="text-align: center;"><b>(</b><b>除拍賣前收回及售出外)</b></p>
+
+<p style="text-align: center;"><b>除特別標明外，所有物業均交吉出售。</b></p></div>
+													<div xstyle="width: 100%; overflow: auto;">
+								<table border="1" cellspacing="1" cellpadding="5" class="tb_auction">
+									<tr>
+										<th nowrap style="width: 40px;">編號</th>
+										<th nowrap style="min-width: 200px;">物業名稱</th>
+										<th nowrap style="min-width: 60px;">用途</th>
+										<th nowrap>建築面積(約) <br>(平方呎)</th>
+										<th nowrap>實用面積 (約) <br>(平方呎)</th>
+										<th nowrap>開價(萬)</th>
+										<th nowrap style="min-width: 90px;">睇樓時間</th>
+										<th nowrap>聯絡</th>
+									</tr>
+																			<tr>
+											<td>1</td>
+											<td class="text-left"><a href="auction_details.php?id=11600&wid=">香港北角電氣道96號3字樓連露台。  (唐四樓)  <br>  (租期 1/3/2026 至28/2/2028 租金$45000)<br>物業編號 26121601</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>1130</td>
+											<td>680</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>2</td>
+											<td class="text-left"><a href="auction_details.php?id=12533&wid=">香港渣甸山布思道9號永安閣 (2座) 9字樓 B單位連地庫40及41號車位。<br>物業編號 26121602</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>1260</td>
+											<td>2800</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>3</td>
+											<td class="text-left"><a href="auction_details.php?id=12545&wid=">柴灣柴灣道111號東港城廣場地下163號舖。<br>物業編號 26121603</a></td>
+											<td>非住宅</td>
+											<td>125<br />
+(未核實)</td>
+											<td>---</td>
+											<td>38</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>4</td>
+											<td class="text-left"><a href="auction_details.php?id=12236&wid=">銅鑼灣高士威道2號華都大廈3字樓A單位。(銀主命)<br>物業編號 26121604</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>1173</td>
+											<td>700</td>
+											<td >12/12 (2-3)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>5</td>
+											<td class="text-left"><a href="auction_details.php?id=12536&wid=">九龍何文田窩打老道72號自由大廈13字樓C單位。<br>物業編號 26121605</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>874</td>
+											<td>608</td>
+											<td >12/12 (2-3)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>6</td>
+											<td class="text-left"><a href="auction_details.php?id=12359&wid=">九龍觀塘宜安街2號2A-2D號、4號及4A-4E號 致昌大廈 4字樓2B-1號單位。 (租期7/5/2026至6/5/2028 租金$5800)<br>物業編號 26121606</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>141</td>
+											<td>60</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>7</td>
+											<td class="text-left"><a href="auction_details.php?id=11987&wid=">荔枝角長裕街11號定豐中心1字樓1,2,3,5,6,7,8,9,10,11 及12號單位。 (銀主命)<br>物業編號 26121607</a></td>
+											<td>非住宅</td>
+											<td>6939<br />
+(未核實)</td>
+											<td>4509<br />
+(未核實)</td>
+											<td>1980</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>8</td>
+											<td class="text-left"><a href="auction_details.php?id=11165&wid=">九龍荔枝角長裕街11號定豐中心5字樓7號單位。  (銀主命) <br>(租期10-3-2025至9-3-2027 租金$20000)<br>物業編號 26121608</a></td>
+											<td>非住宅</td>
+											<td>794<br />
+(未核實)</td>
+											<td>516<br />
+(未核實)</td>
+											<td>220</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>9</td>
+											<td class="text-left"><a href="auction_details.php?id=11168&wid=">九龍荔枝角長裕街11號定豐中心5字樓8號單位。  (銀主命) <br>(租期16-2-2025至15-2-2027 租金$12800)<br>物業編號 26121609</a></td>
+											<td>非住宅</td>
+											<td>568<br />
+(未核實)</td>
+											<td>369<br />
+(未核實)</td>
+											<td>180</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>10</td>
+											<td class="text-left"><a href="auction_details.php?id=12548&wid=">荔枝角長裕街11號定豐中心5字樓9號及10號單位。 (租期8-11-2025至7-11-2028 租金$20000)   (銀主命)<br>物業編號 26121610</a></td>
+											<td>非住宅</td>
+											<td>1062 (合共)<br />
+(未核實)</td>
+											<td>690 (合共)<br />
+(未核實)</td>
+											<td>293</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>11</td>
+											<td class="text-left"><a href="auction_details.php?id=11171&wid=">九龍荔枝角長裕街11號定豐中心5字樓11號單位。  (銀主命) <br>(租期9-6-2025至30-4-2026 租金$12000)<br>物業編號 26121611</a></td>
+											<td>非住宅</td>
+											<td>568<br />
+(未核實)</td>
+											<td>369<br />
+(未核實)</td>
+											<td>180</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>12</td>
+											<td class="text-left"><a href="auction_details.php?id=11174&wid=">九龍荔枝角長裕街11號定豐中心5字樓12號單位。  (銀主命) <br> (租期9-6-2025至8-6-2028 租金$16000)<br>物業編號 26121612</a></td>
+											<td>非住宅</td>
+											<td>777<br />
+(未核實)</td>
+											<td>505<br />
+(未核實)</td>
+											<td>210</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>13</td>
+											<td class="text-left"><a href="auction_details.php?id=12551&wid=">元朗大棠紅棗田村旭明花園J座地下 (SA Lot No.6 in DD118 ) (銀主命)<br>物業編號 26121613</a></td>
+											<td>住宅</td>
+											<td>700<br />
+(未核實)</td>
+											<td>---</td>
+											<td>280</td>
+											<td >12/12 (1-2)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>14</td>
+											<td class="text-left"><a href="auction_details.php?id=12539&wid=">沙田長城街1號沙田第一城(24座)4字樓C單位。(租期20-7-2026至19-7-2028 租金$16000)<br>物業編號 26121614</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>326</td>
+											<td>380</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>15</td>
+											<td class="text-left"><a href="auction_details.php?id=12299&wid=">新界沙田馬鞍山西沙路599號銀湖天峰2座60字樓F單位連露台。<br>物業編號 26121615</a></td>
+											<td>住宅</td>
+											<td>718</td>
+											<td>544</td>
+											<td>486</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>16</td>
+											<td class="text-left"><a href="auction_details.php?id=12164&wid=">新界荃灣川龍街37號川龍樓5樓2號單位連天台。(唐六樓)  (銀主命)<br>物業編號 26121616</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>494<br />
+天台334</td>
+											<td>200</td>
+											<td >14/12 (5-6)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>17</td>
+											<td class="text-left"><a href="auction_details.php?id=12542&wid=">荃灣青山公路段620號 麗城花園 二期7座 41字樓 C單位。 (遺產承辦人)  (事故單位)<br>物業編號 26121617</a></td>
+											<td>住宅</td>
+											<td>688</td>
+											<td>572</td>
+											<td>390</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>18</td>
+											<td class="text-left"><a href="auction_details.php?id=12554&wid=">元朗天水圍天湖路1號嘉湖新北江商場1字樓D173號舖 。<br>物業編號 26121618</a></td>
+											<td>非住宅</td>
+											<td>84<br />
+(未核實)</td>
+											<td>---</td>
+											<td>38</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>19</td>
+											<td class="text-left"><a href="auction_details.php?id=12557&wid=">大嶼山地段編號25號連上蓋物業 (大東山爛頭營10號屋) 。<br>物業編號 26121619</a></td>
+											<td>非住宅</td>
+											<td>地盤面積<br />
+約5250<br />
+(未核實)</td>
+											<td>---</td>
+											<td>58</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>20</td>
+											<td class="text-left"><a href="auction_details.php?id=12560&wid=">深水埗桂林街155號 8字樓。 (唐9樓)  (銀主命)<br>物業編號 26121620</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>575</td>
+											<td>200</td>
+											<td >12/12 (2-3)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>21</td>
+											<td class="text-left"><a href="auction_details.php?id=12404&wid=">九龍灣定業街50號 安德大廈5字樓 C單位。(不提供樓契) (法院令)<br>物業編號 26121621</a></td>
+											<td>住宅</td>
+											<td>402</td>
+											<td>315</td>
+											<td>240</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+										  
+								</table>
+							</div>
+												</div>
+										<div class="col-12 mb-5">
+						<div class="auction_sub_title mb-3"><p style="text-align: center;"><b>承業主、銀主命 及 法院令 公開拍賣</b></p>
+
+<p style="text-align: center;"><b>茲定於 23/12/2026&nbsp;(星期三) 下午3時正</b></p>
+
+<p style="text-align: center;"><b>香港中環德輔道中84-86號章記大廈３樓Ａ室</b></p>
+
+<p style="text-align: center;"><b>(</b><b>除拍賣前收回及售出外)</b></p>
+
+<p style="text-align: center;"><b>除特別標明外，所有物業均交吉出售</b></p></div>
+													<div xstyle="width: 100%; overflow: auto;">
+								<table border="1" cellspacing="1" cellpadding="5" class="tb_auction">
+									<tr>
+										<th nowrap style="width: 40px;">編號</th>
+										<th nowrap style="min-width: 200px;">物業名稱</th>
+										<th nowrap style="min-width: 60px;">用途</th>
+										<th nowrap>建築面積(約) <br>(平方呎)</th>
+										<th nowrap>實用面積 (約) <br>(平方呎)</th>
+										<th nowrap>開價(萬)</th>
+										<th nowrap style="min-width: 90px;">睇樓時間</th>
+										<th nowrap>聯絡</th>
+									</tr>
+																			<tr>
+											<td>1</td>
+											<td class="text-left"><a href="auction_details.php?id=12437&wid=">大坑浣紗街9號4字樓。(唐5樓) (租期1-9-2026至31-8-2028 租金$21000)<br>物業編號 26122301</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>638</td>
+											<td>450</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>2</td>
+											<td class="text-left"><a href="auction_details.php?id=12440&wid=">西灣河耀興道38號東熹苑 (B座)逸熹閣28字樓14號單位 。 (不提供樓契) (法院令)<br>物業編號 26122302</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>433</td>
+											<td>綠表<br />
+280</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>3</td>
+											<td class="text-left"><a href="auction_details.php?id=12443&wid=">香港仔利東邨道5號利東邨東業樓 (B座) 25字樓02號單位。 (不提供樓契) (法院令)<br>物業編號 26122303</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>381</td>
+											<td>綠表<br />
+150</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>4</td>
+											<td class="text-left"><a href="auction_details.php?id=12563&wid=">灣仔駱克道361-363號翹賢商業大廈16字樓A及B單位。 (銀主命)<br>物業編號 26122304</a></td>
+											<td>非住宅</td>
+											<td>1123<br />
+(未核實)</td>
+											<td>---</td>
+											<td>448</td>
+											<td >17/12 (2-3)<br />
+21/12 (2-3)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>5</td>
+											<td class="text-left"><a href="auction_details.php?id=12566&wid=">灣仔駱克道361-363號翹賢商業大廈2字樓A及B單位。 (銀主命)<br>物業編號 26122305</a></td>
+											<td>非住宅</td>
+											<td>1987<br />
+(未核實)</td>
+											<td>---</td>
+											<td>780</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>6</td>
+											<td class="text-left"><a href="auction_details.php?id=12569&wid=">牛頭角定安街9號 富安大廈10字樓F單位。 (銀主命)<br>物業編號 26122307</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>288</td>
+											<td>208</td>
+											<td >8/12 (5-6)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>7</td>
+											<td class="text-left"><a href="auction_details.php?id=10895&wid=">尖沙咀漆咸道南87-105號百利商業中心2字樓2號舖。(銀主命)<br>物業編號 26122308</a></td>
+											<td>非住宅</td>
+											<td>329<br />
+(未核實)</td>
+											<td>---</td>
+											<td>82</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>8</td>
+											<td class="text-left"><a href="auction_details.php?id=12257&wid=">旺角上海街688-690號鎮海商業大廈 9字樓A單位。 (銀主命)<br>物業編號 26122309</a></td>
+											<td>非住宅</td>
+											<td>---</td>
+											<td>456<br />
+(未核實)</td>
+											<td>218</td>
+											<td >22/12 (2-3)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>9</td>
+											<td class="text-left"><a href="auction_details.php?id=12572&wid=">旺角長旺道17號長旺大廈1字樓P單位連平台。<br>物業編號 26122310</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>238 +<br />
+平台160</td>
+											<td>185</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>10</td>
+											<td class="text-left"><a href="auction_details.php?id=9761&wid=">深水埗醫局街120號地下。 (銀主命)<br>物業編號 26122311</a></td>
+											<td>非住宅</td>
+											<td>---</td>
+											<td>922 +<br />
+天井63<br />
+(未核實)</td>
+											<td>680</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>11</td>
+											<td class="text-left"><a href="auction_details.php?id=12458&wid=">黃大仙穎竹街8號竹園北邨 蕙園樓(10座) 11字樓04B單位。 (不提供樓契)  (法院令)<br>物業編號 26122312</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>263</td>
+											<td>綠表<br />
+90</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>12</td>
+											<td class="text-left"><a href="auction_details.php?id=11339&wid=">觀塘大業街27號鴻盛工業大廈9字樓。  (銀主命)<br>物業編號 26122313</a></td>
+											<td>非住宅</td>
+											<td>---</td>
+											<td>2550<br />
+(未核實)</td>
+											<td>750</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>13</td>
+											<td class="text-left"><a href="auction_details.php?id=12578&wid=">九龍鑽石山豐盛街38號瓊麗苑(A座)瓊昌閣30字樓4單位。 (銀主命)<br>物業編號 26122314</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>554</td>
+											<td>自由<br />
+318</td>
+											<td >14/12 (5-6)<br />
+19/12 (2-3)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>14</td>
+											<td class="text-left"><a href="auction_details.php?id=11993&wid=">大埔西徑138A號連花園及天台全幢。(RP of S.A. of Lot No. 329 in D.D. 209) (銀主命)<br>物業編號 26122315</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>三層共 1866<br />
+天台 560</td>
+											<td>680</td>
+											<td >19/12 (1-2)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>15</td>
+											<td class="text-left"><a href="auction_details.php?id=10877&wid=">元朗八鄉水流田271號2字樓連天台。(銀主命)<br>物業編號 26122316</a></td>
+											<td>住宅</td>
+											<td>700</td>
+											<td>646 +<br />
+天台541</td>
+											<td>280</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>16</td>
+											<td class="text-left"><a href="auction_details.php?id=12581&wid=">元朗八鄉竹坑村2字樓連天台 (R.P. Chuk Hang Lot No.75 & Chuk Hang Lot 76 in DD111)。 (銀主命)<br>物業編號 26122317</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>382 +<br />
+天台314</td>
+											<td>200</td>
+											<td >19/12 (2-3)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>17</td>
+											<td class="text-left"><a href="auction_details.php?id=12584&wid=">元朗牛潭尾新圍村84號怡安苑(1期) 4號屋1樓連天台。(S.L. of Lot.2217 in DD104) (銀主命)<br>物業編號 26122318</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>370 +<br />
+天台290<br />
+(未核實)</td>
+											<td>100</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>18</td>
+											<td class="text-left"><a href="auction_details.php?id=12587&wid=">元朗錦田高埔村113號2字樓連天台。(R.P. of S.S.6 of S.B. of Lot.237 in DD103) (銀主命)<br>物業編號 26122319</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>628 +<br />
+天台628<br />
+(未核實)</td>
+											<td>250</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>19</td>
+											<td class="text-left"><a href="auction_details.php?id=10886&wid=">屯門南朗10號2字樓連天台。(銀主命)<br>物業編號 26122320</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>635 +<br />
+天台566</td>
+											<td>300</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>20</td>
+											<td class="text-left"><a href="auction_details.php?id=12590&wid=">屯門鳴琴路3號翠鳴臺7字樓K單位。 (銀主命)<br>物業編號 26122321</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>297<br />
+(未核實)</td>
+											<td>綠表<br />
+198</td>
+											<td >19/12 (2-3)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>21</td>
+											<td class="text-left"><a href="auction_details.php?id=12593&wid=">火炭坳背灣街26 - 28號富騰工業中心 1字樓4號單位。(銀主命)<br>物業編號 26122322</a></td>
+											<td>非住宅</td>
+											<td>9123<br />
+(未核實)</td>
+											<td>7974<br />
+(未核實)</td>
+											<td>1800</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>22</td>
+											<td class="text-left"><a href="auction_details.php?id=12596&wid=">火炭坳背灣街26 - 28號富騰工業中心地下2室16A號單位。(銀主命)<br>物業編號 26122323</a></td>
+											<td>非住宅</td>
+											<td>---</td>
+											<td>136<br />
+(未核實)</td>
+											<td>49</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>23</td>
+											<td class="text-left"><a href="auction_details.php?id=12599&wid=">火炭坳背灣街26 - 28號富騰工業中心地下2室40號單位。(銀主命)<br>物業編號 26122324</a></td>
+											<td>非住宅</td>
+											<td>---</td>
+											<td>111<br />
+(未核實)</td>
+											<td>41</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>24</td>
+											<td class="text-left"><a href="auction_details.php?id=12602&wid=">火炭坳背灣街26 - 28號富騰工業中心地下2室41號單位。(銀主命)<br>物業編號 26122325</a></td>
+											<td>非住宅</td>
+											<td>---</td>
+											<td>114<br />
+(未核實)</td>
+											<td>42</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>25</td>
+											<td class="text-left"><a href="auction_details.php?id=12605&wid=">火炭坳背灣街26 - 28號富騰工業中心地下2室82號單位。(銀主命)<br>物業編號 26122326</a></td>
+											<td>非住宅</td>
+											<td>---</td>
+											<td>124<br />
+(未核實)</td>
+											<td>45</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>26</td>
+											<td class="text-left"><a href="auction_details.php?id=12608&wid=">火炭坳背灣街26 - 28號富騰工業中心地下2室83號單位。(銀主命)<br>物業編號 26122327</a></td>
+											<td>非住宅</td>
+											<td>---</td>
+											<td>123<br />
+(未核實)</td>
+											<td>45</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>27</td>
+											<td class="text-left"><a href="auction_details.php?id=12611&wid=">火炭坳背灣街26 - 28號富騰工業中心地下2室92號單位。(銀主命)<br>物業編號 26122328</a></td>
+											<td>非住宅</td>
+											<td>---</td>
+											<td>92<br />
+(未核實)</td>
+											<td>34</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>28</td>
+											<td class="text-left"><a href="auction_details.php?id=10862&wid=">西貢南圍35號2字樓連天台。(銀主命)<br>物業編號 26122329</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>710 + <br />
+天台699</td>
+											<td>350</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>29</td>
+											<td class="text-left"><a href="auction_details.php?id=10880&wid=">西貢蠔涌村4巷22號。 ( S.A of Lot No.1593 In D.D.244) 全幢 (銀主命)<br>物業編號 26122330</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>3層共654<br />
+天台201</td>
+											<td>195</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>30</td>
+											<td class="text-left"><a href="auction_details.php?id=12494&wid=">沙田橫壆街2-16號沙田中心平台1樓停車場310號車位。<br>物業編號 26122331</a></td>
+											<td>車位</td>
+											<td>---</td>
+											<td>---</td>
+											<td>45</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>31</td>
+											<td class="text-left"><a href="auction_details.php?id=12497&wid=">沙田橫壆街2-16號沙田中心平台1樓停車場311號車位。 (租期1-3-2026至28-2-2027 租金$2300)<br>物業編號 26122332</a></td>
+											<td>車位</td>
+											<td>---</td>
+											<td>---</td>
+											<td>45</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>32</td>
+											<td class="text-left"><a href="auction_details.php?id=12500&wid=">沙田橫壆街2-16號沙田中心平台1樓停車場314號車位。<br>物業編號 26122333</a></td>
+											<td>車位</td>
+											<td>---</td>
+											<td>---</td>
+											<td>45</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>33</td>
+											<td class="text-left"><a href="auction_details.php?id=12398&wid=">長洲觀音灣路35號玫瑰園1座地下及長洲地段899號。 (銀主命)<br>物業編號 26122334</a></td>
+											<td>住宅</td>
+											<td>地盤面積<br />
+約6300 <br />
+(未核實)</td>
+											<td>490 + <br />
+花園663</td>
+											<td>600</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>34</td>
+											<td class="text-left"><a href="auction_details.php?id=12503&wid=">青衣擔杆山路 1號長安邨 (第5座)安湖樓  8字樓02號單位。 (不提供樓契) (法院令)<br>物業編號 26122336</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>126</td>
+											<td>綠表<br />
+53</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>35</td>
+											<td class="text-left"><a href="auction_details.php?id=11333&wid=">粉嶺麻笏村51B號 (Lung Yeuk Tau Ma Wat Wai Lot No. 23 In D.D. 83)、新界北 S.A of Lot No. 2091 in D.D. 83 及 R.P. of S.C of Lot No. 1949 in D.D. 83 。全幢 (銀主命)<br>物業編號 26122337</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>三層共 1110 +<br />
+天台 285</td>
+											<td>428</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>36</td>
+											<td class="text-left"><a href="auction_details.php?id=12614&wid=">粉嶺新屋仔20E號地下連花園 (S.B. of Lot.107 in DD76)。(銀主命)<br>物業編號 26122338</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>658 +<br />
+花園831<br />
+(未核實)</td>
+											<td>180</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>37</td>
+											<td class="text-left"><a href="auction_details.php?id=12263&wid=">粉嶺聯和墟和泰街23號5字樓 。 (唐六樓)  (銀主命)<br>物業編號 26122339</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>803</td>
+											<td>220</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>38</td>
+											<td class="text-left"><a href="auction_details.php?id=12266&wid=">粉嶺聯和墟和泰街25號4字樓 。  (唐五樓) (銀主命)<br>物業編號 26122340</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>803</td>
+											<td>220</td>
+											<td >18/12 (5-6)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>39</td>
+											<td class="text-left"><a href="auction_details.php?id=12269&wid=">粉嶺聯和墟和泰街25號5字樓 。  (唐六樓)  (銀主命)<br>物業編號 26122341</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>803</td>
+											<td>220</td>
+											<td >18/12 (5-6)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>40</td>
+											<td class="text-left"><a href="auction_details.php?id=12617&wid=">荃灣沙咀道364-366號 萬象工業大廈 4字樓連平台。 (銀主命)<br>物業編號 26122342</a></td>
+											<td>非住宅</td>
+											<td>---</td>
+											<td>8720<br />
+(未核實)</td>
+											<td>1500</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div>											</td>
+										</tr>
+																				<tr>
+											<td>41</td>
+											<td class="text-left"><a href="auction_details.php?id=12491&wid=">馬鞍山恆安街2號 耀安邨 耀和樓 (1座) 4字樓22號單位。 (不提供樓契) (法院令)<br>物業編號 26122343</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>369</td>
+											<td>綠表<br />
+105</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>42</td>
+											<td class="text-left"><a href="auction_details.php?id=11702&wid=">新界沙田火炭坳背灣街26-28號富騰工業中心地下2室12號單位。(銀主命)<br>物業編號 26122344</a></td>
+											<td>非住宅</td>
+											<td>227<br />
+(未核實)</td>
+											<td>---</td>
+											<td>45</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>43</td>
+											<td class="text-left"><a href="auction_details.php?id=11705&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室20號單位。(銀主命)<br>物業編號 26122345</a></td>
+											<td>非住宅</td>
+											<td>188<br />
+(未核實)</td>
+											<td>---</td>
+											<td>37</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>44</td>
+											<td class="text-left"><a href="auction_details.php?id=11729&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室27號單位。(銀主命)<br>物業編號 26122346</a></td>
+											<td>非住宅</td>
+											<td>343<br />
+(未核實)</td>
+											<td>---</td>
+											<td>74</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>45</td>
+											<td class="text-left"><a href="auction_details.php?id=11732&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室28號單位。(銀主命)<br>物業編號 26122347</a></td>
+											<td>非住宅</td>
+											<td>303<br />
+(未核實)</td>
+											<td>---</td>
+											<td>66</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>46</td>
+											<td class="text-left"><a href="auction_details.php?id=11735&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室29號單位。(銀主命)<br>物業編號 26122348</a></td>
+											<td>非住宅</td>
+											<td>207<br />
+(未核實)</td>
+											<td>---</td>
+											<td>43</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>47</td>
+											<td class="text-left"><a href="auction_details.php?id=11762&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室30號單位。(銀主命)<br>物業編號 26122349</a></td>
+											<td>非住宅</td>
+											<td>343<br />
+(未核實)</td>
+											<td>---</td>
+											<td>44</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>48</td>
+											<td class="text-left"><a href="auction_details.php?id=11708&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室32號單位。(銀主命)<br>物業編號 26122350</a></td>
+											<td>非住宅</td>
+											<td>225<br />
+(未核實)</td>
+											<td>---</td>
+											<td>47</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>49</td>
+											<td class="text-left"><a href="auction_details.php?id=11711&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室33號單位。(銀主命)<br>物業編號 26122351</a></td>
+											<td>非住宅</td>
+											<td>187<br />
+(未核實)</td>
+											<td>---</td>
+											<td>39</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>50</td>
+											<td class="text-left"><a href="auction_details.php?id=11714&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室35號單位。(銀主命)<br>物業編號 26122352</a></td>
+											<td>非住宅</td>
+											<td>277<br />
+(未核實)</td>
+											<td>---</td>
+											<td>59</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>51</td>
+											<td class="text-left"><a href="auction_details.php?id=11765&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室42號單位。 (銀主命)<br>物業編號 26122353</a></td>
+											<td>非住宅</td>
+											<td>343<br />
+(未核實)</td>
+											<td>---</td>
+											<td>25</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>52</td>
+											<td class="text-left"><a href="auction_details.php?id=11738&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室47A號單位。(銀主命)<br>物業編號 26122354</a></td>
+											<td>非住宅</td>
+											<td>145<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>53</td>
+											<td class="text-left"><a href="auction_details.php?id=11741&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室48號單位。(銀主命)<br>物業編號 26122355</a></td>
+											<td>非住宅</td>
+											<td>235<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>54</td>
+											<td class="text-left"><a href="auction_details.php?id=11768&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室49號單位。<br> 租期 (22/7/2025至21/7/2027) 租金$5,300  (銀主命)<br>物業編號 26122356</a></td>
+											<td>非住宅</td>
+											<td>343<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>55</td>
+											<td class="text-left"><a href="auction_details.php?id=11744&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室50號單位。(銀主命)<br>物業編號 26122357</a></td>
+											<td>非住宅</td>
+											<td>223<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>56</td>
+											<td class="text-left"><a href="auction_details.php?id=11747&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室51號單位。(銀主命)<br>物業編號 26122358</a></td>
+											<td>非住宅</td>
+											<td>328<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>57</td>
+											<td class="text-left"><a href="auction_details.php?id=11717&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室56號單位。(銀主命)<br>物業編號 26122359</a></td>
+											<td>非住宅</td>
+											<td>207<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>58</td>
+											<td class="text-left"><a href="auction_details.php?id=11750&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室57A號單位。(銀主命)<br>物業編號 26122360</a></td>
+											<td>非住宅</td>
+											<td>178<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>59</td>
+											<td class="text-left"><a href="auction_details.php?id=11720&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室78號單位。(銀主命)<br>物業編號 26122361</a></td>
+											<td>非住宅</td>
+											<td>256<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>60</td>
+											<td class="text-left"><a href="auction_details.php?id=11723&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室79號單位。(銀主命)<br>物業編號 26122362</a></td>
+											<td>非住宅</td>
+											<td>230<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>61</td>
+											<td class="text-left"><a href="auction_details.php?id=11753&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室90號單位。(銀主命)<br>物業編號 26122363</a></td>
+											<td>非住宅</td>
+											<td>267<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>62</td>
+											<td class="text-left"><a href="auction_details.php?id=11756&wid=">新界沙田火炭坳背灣街26 - 28號富騰工業中心地下2室93號單位。(銀主命)<br>物業編號 26122364</a></td>
+											<td>非住宅</td>
+											<td>218<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>63</td>
+											<td class="text-left"><a href="auction_details.php?id=12431&wid=">荃灣荃灣東西樓角路138-168號荃豐中心地下(Level 2) 1號舖。 (租期至10-10-2026 租金$85000) (銀主命)<br>物業編號 26122365</a></td>
+											<td>非住宅</td>
+											<td>1787<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>64</td>
+											<td class="text-left"><a href="auction_details.php?id=11189&wid=">新界荃灣荃灣東西樓角路138-168號荃豐中心地下(Level 2) 2號舖。 (銀主命) <br> (租期至30-4-2028 租金$80000)<br>物業編號 26122366</a></td>
+											<td>非住宅</td>
+											<td>1423<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>65</td>
+											<td class="text-left"><a href="auction_details.php?id=11192&wid=">荃灣荃灣東西樓角路138-168號荃豐中心地下(Level 2) 80-88號舖。(銀主命) <br> (i) A80-A88號舖: 租期16-2-2024至15-2-2027 總租金$185000 <br>(ii)GA號舖: 每月租金$2600<br>物業編號 26122367</a></td>
+											<td>非住宅</td>
+											<td>(合共) 3106<br />
+(未核實)</td>
+											<td>---</td>
+											<td>1925</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>66</td>
+											<td class="text-left"><a href="auction_details.php?id=11195&wid=">荃灣荃灣東西樓角路138-168號荃豐中心地下(Level 2) 89號舖 (銀主命)<br>(i) GA9號舖月租$100,000<br>(ii) GA26號舖租期至12-3-2027  租金$20000<br>(iii) GA15,16,24號舖租期至30-11-2027 租金$44000<br>(iv) GA18號舖租期至24-8-2027 租金$25000 <br>(v)GA3, GA6及GA25 : 不交吉, 無租約, 無租金<br>物業編號 26122368</a></td>
+											<td>非住宅</td>
+											<td>2844<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div> </div>											</td>
+										</tr>
+										  
+								</table>
+							</div>
+												</div>
+										<div class="col-12 mb-5">
+						<div class="auction_sub_title mb-3"><p style="text-align: center;"><b>承業主、銀主命、遺產承辦人 及 法院令 公開拍賣</b></p>
+
+<p style="text-align: center;"><b>茲定於 30/12/2026&nbsp;(星期三) 下午3時正</b></p>
+
+<p style="text-align: center;"><b>香港中環德輔道中84-86號章記大廈３樓Ａ室</b></p>
+
+<p style="text-align: center;"><b>(</b><b>除拍賣前收回及售出外)</b></p>
+
+<p style="text-align: center;"><b>除特別標明外，所有物業均交吉出售</b></p></div>
+													<div xstyle="width: 100%; overflow: auto;">
+								<table border="1" cellspacing="1" cellpadding="5" class="tb_auction">
+									<tr>
+										<th nowrap style="width: 40px;">編號</th>
+										<th nowrap style="min-width: 200px;">物業名稱</th>
+										<th nowrap style="min-width: 60px;">用途</th>
+										<th nowrap>建築面積(約) <br>(平方呎)</th>
+										<th nowrap>實用面積 (約) <br>(平方呎)</th>
+										<th nowrap>開價(萬)</th>
+										<th nowrap style="min-width: 90px;">睇樓時間</th>
+										<th nowrap>聯絡</th>
+									</tr>
+																			<tr>
+											<td>1</td>
+											<td class="text-left"><a href="auction_details.php?id=12620&wid=">赤柱赤柱大街40號高層地下。(遺產承辦人)<br>物業編號 26123001</a></td>
+											<td>非住宅</td>
+											<td>600<br />
+(未核實)</td>
+											<td>---</td>
+											<td>700</td>
+											<td >不交吉</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>2</td>
+											<td class="text-left"><a href="auction_details.php?id=12623&wid=">九龍城石鼓壟道25號 寶城大樓 2字樓 3號單連平台。(銀主命)<br>物業編號 26123002</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>254 +<br />
+平台284</td>
+											<td>193.5</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>3</td>
+											<td class="text-left"><a href="auction_details.php?id=12626&wid=">尖沙咀麼地道67號半島中心地庫32號車位。<br>物業編號 26123003</a></td>
+											<td>車位</td>
+											<td>---</td>
+											<td>---</td>
+											<td>85</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>4</td>
+											<td class="text-left"><a href="auction_details.php?id=12386&wid=">尖沙咀麼地道67號半島中心地庫40號車位。(租期3-10-2026至2-1-2027 租金$3000)<br>物業編號 26123004</a></td>
+											<td>車位</td>
+											<td>---</td>
+											<td>---</td>
+											<td>92</td>
+											<td >連約</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>5</td>
+											<td class="text-left"><a href="auction_details.php?id=11357&wid=">長沙灣保安道1號寶安閣地下5號舖連天井。(銀主命)<br>物業編號 26123005</a></td>
+											<td>非住宅</td>
+											<td>---</td>
+											<td>690<br />
+天井50<br />
+(未核實)</td>
+											<td>536.4</td>
+											<td >28/12 (1-2)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>6</td>
+											<td class="text-left"><a href="auction_details.php?id=11363&wid=">觀塘四山街16號油塘工業大廈2座低層地下B2單位。(銀主命)<br>物業編號 26123006</a></td>
+											<td>非住宅</td>
+											<td>3178<br />
+天井249<br />
+(未核實)</td>
+											<td>---</td>
+											<td>819</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913917<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913917<br>" class="contact">92913917<br></a> 馬先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>7</td>
+											<td class="text-left"><a href="auction_details.php?id=12629&wid=">荃灣昌泰街1號 富榮大廈 18字樓A單位。(銀主命)<br>物業編號 26123007</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>386 +<br />
+平台178</td>
+											<td>378</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>8</td>
+											<td class="text-left"><a href="auction_details.php?id=12635&wid=">屯門新墟青棉徑6號 好發大廈4字樓H單位。(銀主命)<br>物業編號 26123008</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>297</td>
+											<td>175</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85295192229<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:95192229<br>" class="contact">95192229<br></a> 楊先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>9</td>
+											<td class="text-left"><a href="auction_details.php?id=12638&wid=">沙田小瀝源路68號廣源邨廣棉樓 (4座)16字樓16號單位。(銀主命)<br>物業編號 26123009</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>264</td>
+											<td>綠表 88</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85262812955<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:62812955<br>" class="contact">62812955<br></a> 陳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>10</td>
+											<td class="text-left"><a href="auction_details.php?id=12641&wid=">青衣青芊街22號青華苑 華奐閣 (A座)31字樓4號單位。(銀主命)<br>物業編號 26123010</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>363</td>
+											<td>自由<br />
+333</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85291386079<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:91386079<br>" class="contact">91386079<br></a> 劉小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>11</td>
+											<td class="text-left"><a href="auction_details.php?id=12644&wid=">粉嶺崇謙堂 7號地下。(Lot No.2516 in D.D.83, Fanling, North, NT & SS14 of SA of Lot No.1676 In D.D. 83, North, NT)。(銀主命)<br>物業編號 26123011</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>363</td>
+											<td>170</td>
+											<td >29/12 (5-6)</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85251778750<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:51778750<br>" class="contact">51778750<br></a> 李先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>12</td>
+											<td class="text-left"><a href="auction_details.php?id=12647&wid=">荃灣馬角街2-6號華興工業大廈13字樓B單位連天台。(銀主命)<br>物業編號 26123012</a></td>
+											<td>非住宅</td>
+											<td>3314 +<br />
+天台2490<br />
+(未核實)</td>
+											<td>---</td>
+											<td>590.4</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85293744386<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:93744386<br>" class="contact">93744386<br></a> 任先生</div><div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>13</td>
+											<td class="text-left"><a href="auction_details.php?id=12650&wid=">馬鞍山恆安街2號 耀安邨 耀平樓(2座) 31字樓10號單位。(銀主命)<br>物業編號 26123013</a></td>
+											<td>住宅</td>
+											<td>775</td>
+											<td>598</td>
+											<td>綠表 300</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85292913141<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:92913141<br>" class="contact">92913141<br></a> 黃小姐</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>14</td>
+											<td class="text-left"><a href="auction_details.php?id=12653&wid=">葵涌青山公路葵涌段303號 iPLACE 6字樓18號工作室。(銀主命)<br>物業編號 26123014</a></td>
+											<td>非住宅</td>
+											<td>646</td>
+											<td>420</td>
+											<td>168</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>15</td>
+											<td class="text-left"><a href="auction_details.php?id=12656&wid=">葵涌葵豐街25-31號 華業工業大廈 A座6字樓M工作室 。 (不提供樓契) (法院令)<br>物業編號 26123015</a></td>
+											<td>非住宅</td>
+											<td>522<br />
+(未核實)</td>
+											<td>---</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85298331884<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:98331884<br>" class="contact">98331884<br></a> 鄭先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>16</td>
+											<td class="text-left"><a href="auction_details.php?id=10682&wid=">太子基隆街26號全幢。 (Kowloon Inland Lot No.3192 地盤面積約956呎)   (銀主命)<br>物業編號 26123016</a></td>
+											<td>住宅 (1樓-3樓) & 非住宅 (地下)</td>
+											<td>---</td>
+											<td>地下700<br />
+一樓868<br />
+二樓868 <br />
+三樓652 <br />
+天台650</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>17</td>
+											<td class="text-left"><a href="auction_details.php?id=11288&wid=">深水埗荔枝角道169號全幢。 (Kowloon Inland Lot No.3885)  (銀主命)<br>物業編號 26123017</a></td>
+											<td>住宅 (1樓-3樓)<br>非住宅 (地下)</td>
+											<td>---</td>
+											<td>地下1072<br />
+閣樓698<br />
+一樓878<br />
+二樓878 <br />
+三樓878</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+																				<tr>
+											<td>18</td>
+											<td class="text-left"><a href="auction_details.php?id=10541&wid=">元朗十八鄉白沙村241號A座地下。(銀主命)<br>物業編號 26123018</a></td>
+											<td>住宅</td>
+											<td>---</td>
+											<td>285</td>
+											<td>---</td>
+											<td >歡迎查詢</td>
+											<td style="min-width: 100px;">
+											<div>													<img style="cursor: pointer; width: 20px; display: inline-block;"
+													onclick="window.open('//api.whatsapp.com/send?phone=85290920099<br>&amp;text=');"
+													src="../images/whatsapp-icon.png" class="img-fluid"  alt="">
+													<a href="tel:90920099<br>" class="contact">90920099<br></a> 吳先生</div><div> </div><div> </div><div> </div><div> </div>											</td>
+										</tr>
+										  
+								</table>
+							</div>
+												</div>
+									<div class="col-md-12">
+					<div style="background-color: whitesmoke; font-size: 14px;" class="p-3">
+						<div class="text-center"><b>注 意 事 項:</b></div>
+						<p>所 有 競 投 者 應 委 託 其 代 表 律 師 在 拍 賣 前 對 其 競 投 物 業 之 業 權 及 契 據 進 行 查 察 。 競 投 者 如 未 經 查 察 而 在 拍 賣 會 競 投 物 業 應 自 行 承 擔其 風 險 ， 任 何 買 家 於 拍 賣 員 落 鎚 後 必 須 接 受 其 競 投 物 業 之 業 權 及 契 據 並 不 能 對 其 物 業 之 業 權 及 契 據 進 行 質 詢 。 而 物 業 之 有 關 契 據 ， 在 拍 賣 前 可 在 賣 方 律 師 樓 供 買 家 查 閱 。 再 者 ， 競 投 者 應 在 競 投 前 對 其 競 投 之 物 業 已 進 行 視 察 並 滿 意 物 業 之 狀 況 才 作 出 競 投 ， 賣 方 並 不 保 證 該 物 業 並 無 違 例 之 建 築 ， 加 建 或 改 建 ， 亦 不 保 證 物 業 之 興 建 附 合 建 築 物 條 例 ， 買 家 不 得 對 物 業 之 違 例 建 築 ， 加 建 或 改 建 進 行 質 詢 或 藉 詞 拒 絕 交 易 。 物 業 次 序 或 有 所 調 動 ， 請 各 界 人 仕 預 早 到 場 。</p>
+					</div>
+				</div>
+						</div>
+	</div>
+	</div>
+    </div>
+</div>
+<style>
+
+@media (min-width:1200px) {
+    .footer-section .foot-menu .row { display: inline-block; font-size: 0px; }
+    .footer-section .foot-menu .row .col-xl-2 { vertical-align: top; float: left; }
+}
+</style>
+<div class="container-fluid footer-section">
+    <div class="container foot-menu">
+        <div class="row" xxclass="XXXrow d-inline-block" xxstyle="font-size:0;">
+                                <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='content.php?wid=100'><h3>公司概覽</h3></a>
+                                                            <ul>
+                                                                            <li><a href="content.php?wid=100">集團簡介</a></li>
+                                                                                <li><a href="content.php?wid=103">發展里程</a></li>
+                                                                                <li><a href="content.php?wid=106">測量行管理層</a></li>
+                                                                                <li><a href="content.php?wid=109">拍賣行管理層</a></li>
+                                                                                <li><a href="content.php?wid=112">客戶名單</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='auction.php?wid=7'><h3>拍賣</h3></a>
+                                                            <ul>
+                                                                            <li><a href="auction.php?wid=82">每期拍賣</a></li>
+                                                                                <li><a href="content.php?wid=85">物業拍賣</a></li>
+                                                                                <li><a href="mortgage_property.php?wid=88">銀主/獨家</a></li>
+                                                                                <li><a href="mortgage_property.php?wid=91">筍盤推介</a></li>
+                                                                                <li><a href="sell_a_property.php?wid=94">網上放售</a></li>
+                                                                                <li><a href="content.php?wid=97">機械及動產拍賣</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='content.php?wid=67'><h3>測量及估價</h3></a>
+                                                            <ul>
+                                                                            <li><a href="content.php?wid=67">物業估價服務</a></li>
+                                                                                <li><a href="content.php?wid=70">項目策劃及發展顧問</a></li>
+                                                                                <li><a href="content.php?wid=73">建築顧問服務</a></li>
+                                                                                <li><a href="content.php?wid=76">租務管理及維修服務</a></li>
+                                                                                <li><a href="content.php?wid=79">移民估價</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='property.php?wid=13'><h3>物業代理</h3></a>
+                                                            <ul>
+                                                                            <li><a href="property.php?wid=55">樓盤查詢</a></li>
+                                                                                <li><a href="property.php?wid=58">租售推介</a></li>
+                                                                                <li><a href="sell_a_property.php?wid=61">網上放盤</a></li>
+                                                                                <li><a href="calculator.php?wid=64">按揭轉介</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='content.php?wid=49'><h3>中國房地產</h3></a>
+                                                            <ul>
+                                                                            <li><a href="content.php?wid=49">房地產評估</a></li>
+                                                                                <li><a href="content.php?wid=52">物業管理服務</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='news.php?wid=19&cid=1'><h3>最新消息</h3></a>
+                                                            <ul>
+                                                                            <li><a href="news.php?wid=43&cid=1">地產新聞</a></li>
+                                                                                <li><a href="news.php?wid=46&cid=4">公司資訊</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='content.php?wid=34'><h3>聯絡我們</h3></a>
+                                                            <ul>
+                                                                            <li><a href="content.php?wid=34">聯絡我們</a></li>
+                                                                                <li><a href="content.php?wid=37">服務查詢</a></li>
+                                                                                <li><a href="content.php?wid=40">就業機會</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                                        <div class="col-xl-2 col-md-3 col-sm-6 d-inline-block" xxstyle="vertical-align: top; float: left;">
+                        <div class="footer-info">
+                            <a href='content.php?wid=28'><h3>重要聲明</h3></a>
+                                                            <ul>
+                                                                            <li><a href="content.php?wid=28">免責聲明</a></li>
+                                                                                <li><a href="content.php?wid=31">私隱政策</a></li>
+                                                                        </ul>
+                                                        </div>
+                    </div>
+                            </div>
+    </div>
+    <!-- <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="row">
+                <div class="col-md-4">
+                    <div class="footer-info">
+                    <h3>Profile </h3>
+                    <ul>
+                        <li><a href="#">Corporate Profile</a></li>
+                        <li><a href="#">Milestone</a></li>
+                        <li><a href="#">C S Surveyors Ltd. Management Profile</a></li>
+                        <li><a href="#">C S Auctioneers Ltd. Management Profile</a></li>
+                        <li><a href="#">List of Clients</a></li>
+                    </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="footer-info">
+                    <h3>Auction </h3>
+                    <ul>
+                        <li><a href="#">Coming Auctions</a></li>
+                        <li><a href="#">Property Auction</a></li>
+                        <li><a href="#">Mortgagee Properties / Exclusive Listings</a></li>
+                        <li><a href="#">Best Buy</a></li>
+                        <li><a href="#">Sell a Property</a></li>
+                        <li><a href="#">Chattles and Machinery</a></li>
+                    </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="footer-info">
+                    <h3>Valuation</h3>
+                    <ul>
+                        <li><a href="#">Property Valuation</a></li>
+                        <li><a href="#">Project Planning & <br>
+                        Management Consultancy</a></li>
+                        <li><a href="#">Building Consultancy</a></li>
+                        <li><a href="#">Tenancy Management</a></li>
+                        <li><a href="#">Mandatory Building Inspection</a></li>
+                    </ul>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="row">
+                <div class="col-md-4">
+                    <div class="footer-info">
+                    <h3>Agency </h3>
+                    <ul>
+                        <li><a href="#">Find a Property</a></li>
+                        <li><a href="#">Best Buy and Best Rent</a></li>
+                        <li><a href="#">Sell a Property</a></li>
+                        <li><a href="#">Mortgage Referral</a></li>
+                    </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="footer-info">
+                    <h3>China Div. </h3>
+                    <ul>
+                        <li><a href="#">Property Valuation</a></li>
+                        <li><a href="#">Property Management</a></li>
+                    </ul>
+                    </div>
+                    <div class="footer-info footer-info-bottom">
+                    <h3>News & Info.</h3>
+                    <ul>
+                        <li><a href="#">Property News</a></li>
+                        <li><a href="#">Company News</a></li>
+                    </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="footer-info">
+                    <h3>Contact Us </h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Enquiries</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                    </div>
+                    <div class="footer-info footer-info-bottom">
+                    <h3>Important  Statements</h3>
+                    <ul>
+                        <li><a href="#">Disclaimer</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div> -->
+    <div class="copyright-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="footer-icon-logo-box">
+                        <div class="footer-logo"><a href="#"><img src="../images/logo.png" class="img-fluid"  alt=""></a></div>
+                        <div class="footer-icon">
+                        <ul>
+                                                        <li><a target="_blank" href="https://www.facebook.com/C-S-Group-1537892253168715/"><img src="../images/icon1.png" class="img-fluid" alt=""></a></li>
+                                                                                    <li><a target="_blank" href="https://www.instagram.com/cs_auction/"><img src="../images/icon2.png" class="img-fluid" alt=""></a></li>
+                                                                                    <li><a target="_blank" href="https://www.youtube.com/@忠誠銀主法院令及筍盤"><img src="../images/icon3.png" class="img-fluid" alt=""></a></li>
+                                                                                    <li><a target="_blank" href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzI3MDM1MDY5Mw==&amp;mid=100000066&amp;idx=1&amp;sn=f9802ea710805e271f"><img src="../images/icon4.png" class="img-fluid" alt=""></a></li>
+                                                    </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="copyright-info">
+                        <p>© 2026 C S Property Group 忠誠地產集團. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+
+@media only screen and (max-width: 767px) {
+    .footer-icon-logo-box .footer-logo { margin-bottom: 0; }
+    .footer-icon {
+        position: fixed;
+        background-color: white;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+    }
+    .footer-icon ul li { padding: 10px; }
+    .copyright-section {
+        margin-bottom: 50px;
+    }
+}
+</style><script src="https://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js"></script> 
+<script src="../js/bootstrap.js"></script> 
+<script src="../js/aos.js"></script> 
+<script src="../js/owl.carousel.js"></script> 
+<script src="../js/custom.js"></script></body>
+</html>
