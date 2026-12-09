@@ -104,10 +104,10 @@ fn parse_row(tds: &[ElementRef]) -> Result<Property> {
     })
 }
 
-/// All `../attachment/.../inner_*.jpeg` on the detail page, in page order (floor plan is not an inner image).
+/// Full-size photos linked from the gallery thumbnails (`<a href="../attachment/YYYY-MM/x.jpeg">`), in page order; floor plan lives under `attachment/floor_plan/` so it's excluded.
 pub fn parse_photos(html: &str) -> Vec<String> {
     static RE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r#"\.\./(attachment/[^"'\s]*/inner_[^"'\s]+\.jpe?g)"#).unwrap()
+        Regex::new(r#"href=['"]\.\./(attachment/\d{4}-\d{2}/[^/"'\s]+\.jpe?g)['"]"#).unwrap()
     });
     dedupe(
         RE.captures_iter(html)
@@ -199,7 +199,7 @@ mod tests {
         assert_eq!(p.len(), 9);
         assert_eq!(
             p[0],
-            "https://www.chungsen.com.hk/attachment/2026-10/inner/inner_17930652412ip7H.jpeg"
+            "https://www.chungsen.com.hk/attachment/2026-10/17930652412ip7H.jpeg"
         );
     }
 }

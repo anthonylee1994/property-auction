@@ -22,7 +22,7 @@ Chung Sen's server only accepts TLS 1.2 with static RSA key exchange (no ECDHE).
 | Auction date list | `<select id="biddate">` options; value = auction id (e.g. `20260023`), text = `YYYY/MM/DD time \| venue` | `<select>` options under "請選擇日期"; value = auction id (e.g. `897`), text = `D-M-YYYY` |
 | Per-date page     | `bid_list.php?bid={id}`                                                                                  | `auction.php?cid={id}`                                                                    |
 | Listing id        | `item.php?item_no={id}`                                                                                  | `auction_details.php?id={id}`                                                             |
-| Photos            | detail page: `upload/realestate/{item_no}_*.jpg` (incl. floor plan)                                      | detail page: all `../attachment/.../inner_*.jpeg` (floor plan excluded)                   |
+| Photos            | detail page: `upload/realestate/{item_no}_*.jpg` (incl. floor plan)                                      | detail page: full-size `../attachment/YYYY-MM/*.jpeg` linked from gallery thumbnails (floor plan excluded)                   |
 | Venue / time      | in option text                                                                                           | in the `auction_sub_title` block above each table                                         |
 
 Scrape steps per site:

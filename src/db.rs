@@ -55,6 +55,12 @@ pub fn open(path: &str) -> Result<Connection> {
         migrate_address_key(&conn)?;
     }
     conn.execute_batch(SCHEMA)?;
+    // Chung Sen used to store blurry `inner_` thumbnails; the full-size file sits one dir up.
+    conn.execute(
+        "UPDATE property SET image_urls = replace(image_urls, '/inner/inner_', '/')
+         WHERE source = 'chungsen' AND posted_at IS NULL AND image_urls LIKE '%/inner/inner_%'",
+        [],
+    )?;
     Ok(conn)
 }
 
@@ -288,6 +294,40 @@ mod tests {
         assert_eq!(
             rows,
             vec![("x1".into(), Some("p".into())), ("y".into(), None)]
+        );
+        drop(conn);
+        std::fs::remove_file(&path).unwrap();
+    }
+
+    #[test]
+    fn open_upgrades_chungsen_thumbnails() {
+        let path = std::env::temp_dir().join(format!("pa-inner-{}.db", std::process::id()));
+        let conn = open(path.to_str().unwrap()).unwrap();
+        let a = upsert_auction(&conn, "chungsen", &auction("1", "2999-01-01")).unwrap();
+        let inner = "https://x/attachment/2026-10/inner/inner_a.jpeg";
+        upsert_property(&conn, a, "chungsen", &prop("new", Some(vec![inner]))).unwrap();
+        upsert_property(&conn, a, "chungsen", &prop("done", Some(vec![inner]))).unwrap();
+        conn.execute(
+            "UPDATE property SET posted_at = 'x' WHERE address_key = 'done'",
+            [],
+        )
+        .unwrap();
+        drop(conn);
+
+        let conn = open(path.to_str().unwrap()).unwrap();
+        let urls: Vec<String> = conn
+            .prepare("SELECT image_urls FROM property ORDER BY address_key DESC")
+            .unwrap()
+            .query_map([], |r| r.get(0))
+            .unwrap()
+            .collect::<rusqlite::Result<_>>()
+            .unwrap();
+        assert_eq!(
+            urls,
+            vec![
+                r#"["https://x/attachment/2026-10/a.jpeg"]"#,
+                r#"["https://x/attachment/2026-10/inner/inner_a.jpeg"]"#
+            ]
         );
         drop(conn);
         std::fs::remove_file(&path).unwrap();
