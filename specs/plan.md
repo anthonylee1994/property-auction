@@ -7,3 +7,5 @@ Chung Sen Site: https://www.chungsen.com.hk/tc/auction.php
 For each site, it has different auction date pages, please scape all auction date pages for each site.
 
 Please design the database schema to suitable for both sites.
+
+Write a spec/design-spec.md first.
