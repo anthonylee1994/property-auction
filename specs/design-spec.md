@@ -101,7 +101,7 @@ Rules:
 
 - One post per property with `posted_at IS NULL`, at least one photo, and an auction date in the future, oldest auction first.
 - Post photos = the property's photos in site order, max 10 (Instagram carousel limit).
-- Photo URLs are the site's own (Instagram fetches them); no image hosting on our side. Exception: Chung Sen photos go through the free `wsrv.nl` image proxy (resized to 1440px wide), since Instagram's fetcher times out on Chung Sen's legacy TLS / slow overseas link (subcode 2207003). We GET each proxied URL first to warm its cache. Trade-off: depends on a third-party proxy staying up.
+- Photo URLs are the site's own (Instagram fetches them); no image hosting on our side. Exception: Chung Sen photos go through WordPress's free Photon CDN `i0.wp.com` (resized to 1440px wide, fetches the origin over HTTP; `wsrv.nl` was rejected by Instagram with subcode 2207052), since Instagram's fetcher times out on Chung Sen's legacy TLS / slow overseas link (subcode 2207003). We GET each proxied URL first to warm its cache. Trade-off: depends on a third-party proxy staying up.
 - Caption format (lines with no data are omitted):
 
 ```

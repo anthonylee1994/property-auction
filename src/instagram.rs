@@ -135,10 +135,11 @@ fn is_ready(body: &Value) -> Result<bool> {
 }
 
 /// Chung Sen's legacy TLS (static RSA / 1024-bit DHE) and slow overseas link make Instagram time out (subcode 2207003),
-/// so its photos go through the wsrv.nl image proxy, resized to Instagram's max width.
+/// so its photos go through WordPress's Photon CDN (fetches over plain HTTP), resized to Instagram's max width.
+/// wsrv.nl was rejected by Instagram (subcode 2207052), likely Cloudflare blocking Meta's fetcher.
 fn ig_image_url(url: &str) -> String {
     match url.strip_prefix("https://www.chungsen.com.hk/") {
-        Some(path) => format!("https://wsrv.nl/?url=www.chungsen.com.hk/{path}&w=1440&output=jpg"),
+        Some(path) => format!("https://i0.wp.com/www.chungsen.com.hk/{path}?w=1440"),
         None => url.to_string(),
     }
 }
@@ -237,7 +238,7 @@ mod tests {
     fn image_proxy() {
         assert_eq!(
             ig_image_url("https://www.chungsen.com.hk/attachment/2026-11/a.jpeg"),
-            "https://wsrv.nl/?url=www.chungsen.com.hk/attachment/2026-11/a.jpeg&w=1440&output=jpg"
+            "https://i0.wp.com/www.chungsen.com.hk/attachment/2026-11/a.jpeg?w=1440"
         );
         let aa = "https://www.aaproperty.com.hk/x.jpg";
         assert_eq!(ig_image_url(aa), aa);
