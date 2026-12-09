@@ -50,9 +50,16 @@ async fn publish(client: &Client, ig_id: &str, token: &str, post: &Post) -> Resu
     };
     let media_url = format!("https://{host}/v21.0/{ig_id}/media");
     let caption = caption(post);
-    let images = &post.image_urls[..post.image_urls.len().min(10)];
+    let images: Vec<String> = post
+        .image_urls
+        .iter()
+        .take(10)
+        .map(|u| ig_image_url(u))
+        .collect();
+    // Warm the proxy cache so Instagram's own fetch is fast; failures surface later via Instagram anyway.
+    futures::future::join_all(images.iter().map(|u| client.get(u).send())).await;
 
-    let creation_id = if let [image] = images {
+    let creation_id = if let [image] = images.as_slice() {
         call(
             client,
             &media_url,
@@ -65,7 +72,7 @@ async fn publish(client: &Client, ig_id: &str, token: &str, post: &Post) -> Resu
         .await?
     } else {
         let mut children = Vec::new();
-        for image in images {
+        for image in &images {
             children.push(
                 call(
                     client,
@@ -124,6 +131,15 @@ fn is_ready(body: &Value) -> Result<bool> {
         Some("FINISHED") => Ok(true),
         Some("IN_PROGRESS") => Ok(false),
         _ => bail!("Instagram container 唔得：{body}"),
+    }
+}
+
+/// Chung Sen's legacy TLS (static RSA / 1024-bit DHE) and slow overseas link make Instagram time out (subcode 2207003),
+/// so its photos go through the wsrv.nl image proxy, resized to Instagram's max width.
+fn ig_image_url(url: &str) -> String {
+    match url.strip_prefix("https://www.chungsen.com.hk/") {
+        Some(path) => format!("https://wsrv.nl/?url=www.chungsen.com.hk/{path}&w=1440&output=jpg"),
+        None => url.to_string(),
     }
 }
 
@@ -215,6 +231,16 @@ mod tests {
         assert!(!is_ready(&json!({"status_code": "IN_PROGRESS"})).unwrap());
         assert!(is_ready(&json!({"status_code": "ERROR"})).is_err());
         assert!(is_ready(&json!({"error": {"code": 100}})).is_err());
+    }
+
+    #[test]
+    fn image_proxy() {
+        assert_eq!(
+            ig_image_url("https://www.chungsen.com.hk/attachment/2026-11/a.jpeg"),
+            "https://wsrv.nl/?url=www.chungsen.com.hk/attachment/2026-11/a.jpeg&w=1440&output=jpg"
+        );
+        let aa = "https://www.aaproperty.com.hk/x.jpg";
+        assert_eq!(ig_image_url(aa), aa);
     }
 
     #[test]
