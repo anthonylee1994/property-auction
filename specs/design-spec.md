@@ -14,7 +14,7 @@ CLI: `property-auction [scrape|publish]`; no argument runs both. Meant to run fr
 
 Both sites are server-rendered UTF-8 HTML; no JS rendering or login needed.
 
-Chung Sen's server only accepts TLS 1.2 with static RSA key exchange (no ECDHE). rustls will never support that, so HTTP uses native-tls (OpenSSL on Linux). It also offers DHE with a 1024-bit key, which OpenSSL rejects (`dh key too small`), so the runtime image sets `OPENSSL_CONF` to drop DHE ciphers (`DEFAULT:!kDHE`), forcing static RSA.
+Chung Sen's server only accepts TLS 1.2 with static RSA key exchange (no ECDHE). rustls will never support that, so HTTP uses native-tls (OpenSSL on Linux). It also offers DHE with a 1024-bit key, which OpenSSL rejects (`dh key too small`), so the runtime image sets `OPENSSL_CONF` to `CipherString = DEFAULT@SECLEVEL=1`. Dropping DHE via config doesn't work: native-tls overrides the cipher list but keeps the security level.
 
 |                   | AA Property                                                                                              | Chung Sen                                                                                 |
 | ----------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
